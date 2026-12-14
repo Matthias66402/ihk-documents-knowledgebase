@@ -75,15 +75,48 @@ Bewusst **nicht** gelöscht: gleich lautende Paragrafen der beiden Prüfungsordn
 - *Was kostet die Ausbildereignungsprüfung?* Die Stelle mit 170 Euro ist nicht unter den ersten 5, stattdessen kommen Seiten über Lehrgangspreise. Im ersten Lauf lag sie auf Platz 5.
 - *Wie viele Urlaubstage hat ein 17-jähriger Azubi mindestens?* Erwartet waren 25 Werktage, geantwortet wurden 27. Maßgeblich ist das Alter zu Jahresbeginn; die Frage ist deshalb selbst nicht ganz eindeutig.
 
-## 6 Grenzen
+## 6 Zweite Messung: neue Fragen und Stichwortsuche
+
+**Anlass.** Die 170-Euro-Stelle fehlte unter den ersten 5 Treffern. Unsere Vermutung: Eine zusätzliche Stichwortsuche (BM25) findet solche Fachwörter besser. Wir führen ihre Rangliste mit der Bedeutungssuche zusammen (Reciprocal Rank Fusion, übliche Standardwerte, nichts nachjustiert).
+
+**Neue Fragen.** Weil die ersten 25 Fragen kein unabhängiger Test mehr sind, haben wir vor dem Bau der Stichwortsuche 25 weitere festgelegt (20 beantwortbar, 5 nicht), bewusst in Alltagssprache.
+
+| Neue Fragen | Rohtext | Aufbereitet | Aufbereitet + Stichwortsuche |
+|---|---|---|---|
+| Richtige Quelle unter den ersten 5 | 20 von 20 | 20 von 20 | 18 von 20 |
+| Richtige Textstelle unter den ersten 5 | 19 von 20 | **20 von 20** | 15 von 20 |
+| Richtige Textstelle auf Platz 1 | 12 von 20 | **15 von 20** | 11 von 20 |
+| Antwort korrekt (Stichwortprüfung) | 16 von 20 | **18 von 20** | 15 von 20 |
+| Antwort korrekt (gelesen, siehe Grenzen) | 15 von 20 | **17 von 20** | 13 von 20 |
+| Nicht beantwortbare Fragen abgelehnt | 5 von 5 | 5 von 5 | 5 von 5 |
+| Verbrauchte Tokens für 25 Fragen | 38.433 | 28.800 (−25 %) | 26.735 |
+
+Auch bei den ersten Fragen schneidet die Stichwortsuche schlechter ab: 15 statt 18 von 20 Antworten korrekt.
+
+**Die Vermutung war falsch: Die Stichwortsuche verschlechtert die Ergebnisse.** Wir lassen sie ausgeschaltet.
+
+- Azubis fragen mit anderen Wörtern als die IHK. Auf „Mein Ausbildungsbetrieb ist pleite“ antwortet die Seite zur *Insolvenz*. Die Bedeutungssuche findet sie auf Platz 2, die Stichwortsuche erst auf Platz 94, zusammen landet sie auf Platz 8.
+- Häufige Wörter wie „Prüfung“ oder „Betrieb“ ziehen unpassende Abschnitte nach vorn.
+- Auch der Anlass bleibt ungelöst: Die 170-Euro-Stelle rutscht von Platz 7 auf Platz 9.
+
+**Die Aufbereitung liegt bei den neuen Fragen vorn,** mit zwei richtigen Antworten mehr als der Rohtext. Bei 20 Fragen und einem Lauf ist das ein Hinweis, kein Beweis. Ein Fall zeigt den Nutzen direkt: Für die Zwischenprüfung mit praktischer Prüfung nennt der Rohtext 175 Euro, der aufbereitete Bestand richtig 150 Euro.
+
+**Fehlfälle im aufbereiteten Bestand:**
+
+- *Was verdient man während einer Einstiegsqualifizierung?* und *Muss ich mich bei der Prüfung ausweisen?* Die richtige Stelle steht auf Platz 1, das Sprachmodell lehnt trotzdem ab. Hier liegt der Fehler nicht an der Suche.
+- *Wie viele Mitglieder hat ein Prüfungsausschuss?* „Drei“ stimmt als Regel. Die Antwort ergänzt aber, es gebe derzeit keine größeren Ausschüsse. Das gilt nur für Fortbildungsprüfungen; bei Abschlussprüfungen haben vier Ausschüsse fünf Mitglieder.
+
+## 7 Grenzen
 
 - Der Schwellenwert allein trennt nicht: Die Frage nach der IHK Bremen erreicht 0,71, eine beantwortbare Frage nur 0,56. Vier der fünf Ablehnungen leistet das Sprachmodell, nicht die Suche.
-- Ob eine Antwort korrekt ist, prüft das Programm über Stichwörter. Das ersetzt kein Lesen der Antworten.
+- Ob eine Antwort korrekt ist, prüft das Programm über Stichwörter. Das ersetzt kein Lesen der Antworten: Bei den neuen Fragen zählte es vier Antworten als richtig, die es nicht sind. Aus dem Rohtext hieß es z. B., ChatGPT sei in der Projektarbeit nicht zulässig; erlaubt ist es als gekennzeichnetes Hilfsmittel.
+- Alle 50 Fragen hat der KI-Assistent Claude aus den Texten formuliert, nicht Azubis. Er hat auch die Antworten auf die neuen Fragen gelesen und bewertet. **Vor der Abgabe selbst nachprüfen** (`eval/results.csv`). Auch die neuen Fragen sind nach dieser Auswertung kein unabhängiger Test mehr.
+- Die Antworten stammen aus je einem Lauf. Schwankungen von einer Antwort sind normal.
 - 99 von 115 Dokumenten nennen keinen Stand. Das FAQ-PDF ist von April 2025 und beschreibt die Umstellung der Prüfungsanmeldung noch als Vorhaben.
 - Gehaltsfragen zu einzelnen Berufen kann der Bestand nicht beantworten.
 
-## 7 Nächste Schritte
+## 8 Nächste Schritte
 
-1. Stichwortsuche mit der Bedeutungssuche kombinieren, damit Wörter wie „Ausbildereignungsprüfung“ stärker zählen.
-2. Neue, schwierigere Fragen sammeln, am besten von Azubis oder Ausbildern, und damit unabhängig messen.
+1. Fragen von Azubis oder Ausbildern sammeln und damit unabhängig messen.
+2. Anweisung an das Sprachmodell prüfen: Es lehnt Fragen ab, obwohl die richtige Stelle vorliegt.
 3. Entscheiden, ob Berufsprofile und Vergütungen dazukommen.

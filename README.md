@@ -17,11 +17,15 @@ copy .env.example .env      # OPENAI_API_KEY eintragen
 python discover.py              # optional: Kandidaten neu suchen -> data/candidates.csv
 python pipeline.py prepare      # laden, bereinigen, zuschneiden, Bericht (keine API-Kosten)
 python pipeline.py embed        # Embeddings berechnen, in data/chroma/ speichern
-python -m eval.run_eval --llm   # messen: Rohtext gegen aufbereiteten Bestand
+python -m eval.run_eval --llm   # messen: Rohtext, aufbereitet, mit Stichwortsuche
 pytest                          # Aufbereitung prüfen (nach prepare)
 ```
 
 Geladene Originale bleiben liegen; `python pipeline.py ingest --refresh` lädt sie neu.
+
+Die Messung hält 5 API-Anfragen pro Minute ein und dauert beim ersten Mal rund 30 Minuten. Fertige Antworten werden gespeichert, ein Abbruch kostet also nichts. Ohne `--llm` misst sie nur die Suche, in Sekunden.
+
+Die Stichwortsuche (`src/keyword.py`) ist standardmäßig aus, weil sie in der Messung schlechter abschnitt; einschalten mit `answer(frage, hybrid=True)`.
 
 Die Originale der IHK und alle Volltexte liegen nicht im Repository (fremde Inhalte, teils mit Kontaktdaten). `prepare` lädt und erzeugt sie neu; ändert die IHK ihre Seiten, können die Zahlen abweichen. Herkunft, Abrufzeit und Prüfsumme jeder Datei stehen in `data/raw/manifest.jsonl`.
 
@@ -35,4 +39,4 @@ Die Originale der IHK und alle Volltexte liegen nicht im Repository (fremde Inha
 | `data/rejected_*.jsonl` | alles Verworfene mit Grund |
 | `docs/auswertung.md` | Zahlen je Schritt, automatisch erzeugt |
 | `docs/kapitel-aufbereitung.md` | Entwurf des Berichtskapitels |
-| `eval/` | Fragen, Ergebnisse, erste Fassung (`*_v1`) |
+| `eval/` | Fragen (`questions.csv`, `questions_test.csv`), aktuelle Ergebnisse, frühere Läufe (`*_v1`, `*_v2`) |

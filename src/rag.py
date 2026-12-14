@@ -30,8 +30,10 @@ def keyword_index(collection: str) -> BM25:
     return BM25(data["ids"], texts)
 
 
-def search(query: str, k: int = TOP_K, collection: str = COLLECTION, hybrid: bool = True) -> list[dict]:
+def search(query: str, k: int = TOP_K, collection: str = COLLECTION, hybrid: bool = False) -> list[dict]:
     """Bedeutungssuche, bei hybrid=True zusammengeführt mit der Stichwortsuche.
+
+    Standard ist aus: In der Messung fand die Zusammenführung weniger richtige Stellen (docs/kapitel-aufbereitung.md, Abschnitt 6).
 
     Zusammengeführt wird über die Rangplätze (Reciprocal Rank Fusion): Wer in beiden Listen weit oben steht,
     gewinnt. Die Ähnlichkeit bleibt bei jedem Treffer erhalten, weil der Schwellenwert sie braucht.
@@ -52,7 +54,7 @@ def search(query: str, k: int = TOP_K, collection: str = COLLECTION, hybrid: boo
 
 
 def answer(query: str, k: int = TOP_K, min_similarity: float = MIN_SIMILARITY, collection: str = COLLECTION,
-           hybrid: bool = True) -> dict:
+           hybrid: bool = False) -> dict:
     hits = search(query, k, collection, hybrid)
     used = [h for h in hits if h["similarity"] >= min_similarity]
     if not used:   # nichts ähnlich genug: Sprachmodell gar nicht erst fragen

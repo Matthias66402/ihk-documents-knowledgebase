@@ -1,151 +1,237 @@
-﻿fragen;variante;id;frage;beantwortbar;rang_quelle;rang_stelle
-erste Fragen;roh;1;Wie lange dauert die Probezeit in der Ausbildung?;ja;1.0;1.0
-erste Fragen;aufbereitet;1;Wie lange dauert die Probezeit in der Ausbildung?;ja;1.0;2.0
-erste Fragen;hybrid;1;Wie lange dauert die Probezeit in der Ausbildung?;ja;1.0;2.0
-erste Fragen;roh;2;Wie oft kann ich eine nicht bestandene Abschlussprüfung wiederholen?;ja;1.0;1.0
-erste Fragen;aufbereitet;2;Wie oft kann ich eine nicht bestandene Abschlussprüfung wiederholen?;ja;1.0;1.0
-erste Fragen;hybrid;2;Wie oft kann ich eine nicht bestandene Abschlussprüfung wiederholen?;ja;1.0;1.0
-erste Fragen;roh;3;Was kostet die Ausbildereignungsprüfung?;ja;1.0;1.0
-erste Fragen;aufbereitet;3;Was kostet die Ausbildereignungsprüfung?;ja;4.0;
-erste Fragen;hybrid;3;Was kostet die Ausbildereignungsprüfung?;ja;;
-erste Fragen;roh;4;Wie hoch ist die Gebühr für die Abschlussprüfung in einem kaufmännischen Beruf mit mündlicher Prüfung?;ja;1.0;
-erste Fragen;aufbereitet;4;Wie hoch ist die Gebühr für die Abschlussprüfung in einem kaufmännischen Beruf mit mündlicher Prüfung?;ja;1.0;1.0
-erste Fragen;hybrid;4;Wie hoch ist die Gebühr für die Abschlussprüfung in einem kaufmännischen Beruf mit mündlicher Prüfung?;ja;1.0;1.0
-erste Fragen;roh;5;Was kostet die Eintragung eines Ausbildungsvertrags für ein IHK-Unternehmen?;ja;1.0;1.0
-erste Fragen;aufbereitet;5;Was kostet die Eintragung eines Ausbildungsvertrags für ein IHK-Unternehmen?;ja;1.0;1.0
-erste Fragen;hybrid;5;Was kostet die Eintragung eines Ausbildungsvertrags für ein IHK-Unternehmen?;ja;1.0;1.0
-erste Fragen;roh;6;Was passiert, wenn ich am Prüfungstag krank bin?;ja;3.0;3.0
-erste Fragen;aufbereitet;6;Was passiert, wenn ich am Prüfungstag krank bin?;ja;3.0;3.0
-erste Fragen;hybrid;6;Was passiert, wenn ich am Prüfungstag krank bin?;ja;3.0;3.0
-erste Fragen;roh;7;Ich möchte vor der Prüfung zurücktreten. Welche Gebühr fällt an?;ja;1.0;1.0
-erste Fragen;aufbereitet;7;Ich möchte vor der Prüfung zurücktreten. Welche Gebühr fällt an?;ja;1.0;1.0
-erste Fragen;hybrid;7;Ich möchte vor der Prüfung zurücktreten. Welche Gebühr fällt an?;ja;3.0;3.0
-erste Fragen;roh;8;Bis wann muss der Antrag auf vorzeitige Zulassung zur Winterprüfung gestellt werden?;ja;1.0;1.0
-erste Fragen;aufbereitet;8;Bis wann muss der Antrag auf vorzeitige Zulassung zur Winterprüfung gestellt werden?;ja;1.0;1.0
-erste Fragen;hybrid;8;Bis wann muss der Antrag auf vorzeitige Zulassung zur Winterprüfung gestellt werden?;ja;1.0;1.0
-erste Fragen;roh;9;Welchen Notendurchschnitt brauche ich für die vorzeitige Zulassung?;ja;1.0;1.0
-erste Fragen;aufbereitet;9;Welchen Notendurchschnitt brauche ich für die vorzeitige Zulassung?;ja;1.0;1.0
-erste Fragen;hybrid;9;Welchen Notendurchschnitt brauche ich für die vorzeitige Zulassung?;ja;1.0;1.0
-erste Fragen;roh;10;Um wie viele Monate kann ich mit Abitur die Ausbildung verkürzen?;ja;2.0;2.0
-erste Fragen;aufbereitet;10;Um wie viele Monate kann ich mit Abitur die Ausbildung verkürzen?;ja;2.0;2.0
-erste Fragen;hybrid;10;Um wie viele Monate kann ich mit Abitur die Ausbildung verkürzen?;ja;1.0;1.0
-erste Fragen;roh;11;Wie viele Jahre Berufserfahrung brauche ich für die Externenprüfung bei einem dreijährigen Beruf?;ja;1.0;1.0
-erste Fragen;aufbereitet;11;Wie viele Jahre Berufserfahrung brauche ich für die Externenprüfung bei einem dreijährigen Beruf?;ja;1.0;1.0
-erste Fragen;hybrid;11;Wie viele Jahre Berufserfahrung brauche ich für die Externenprüfung bei einem dreijährigen Beruf?;ja;1.0;1.0
-erste Fragen;roh;12;Wie groß darf das Berichtsheft beim Hochladen höchstens sein?;ja;1.0;1.0
-erste Fragen;aufbereitet;12;Wie groß darf das Berichtsheft beim Hochladen höchstens sein?;ja;1.0;1.0
-erste Fragen;hybrid;12;Wie groß darf das Berichtsheft beim Hochladen höchstens sein?;ja;1.0;1.0
-erste Fragen;roh;13;Muss mich der Betrieb am Tag vor der schriftlichen Abschlussprüfung freistellen?;ja;1.0;1.0
-erste Fragen;aufbereitet;13;Muss mich der Betrieb am Tag vor der schriftlichen Abschlussprüfung freistellen?;ja;1.0;1.0
-erste Fragen;hybrid;13;Muss mich der Betrieb am Tag vor der schriftlichen Abschlussprüfung freistellen?;ja;1.0;1.0
-erste Fragen;roh;14;Wie viele Urlaubstage hat ein 17-jähriger Azubi mindestens?;ja;1.0;1.0
-erste Fragen;aufbereitet;14;Wie viele Urlaubstage hat ein 17-jähriger Azubi mindestens?;ja;1.0;3.0
-erste Fragen;hybrid;14;Wie viele Urlaubstage hat ein 17-jähriger Azubi mindestens?;ja;1.0;1.0
-erste Fragen;roh;15;Darf mein Betrieb mir Minusstunden anrechnen, wenn nichts zu tun ist?;ja;5.0;5.0
-erste Fragen;aufbereitet;15;Darf mein Betrieb mir Minusstunden anrechnen, wenn nichts zu tun ist?;ja;1.0;1.0
-erste Fragen;hybrid;15;Darf mein Betrieb mir Minusstunden anrechnen, wenn nichts zu tun ist?;ja;1.0;1.0
-erste Fragen;roh;16;Wie lang muss die Pause für Jugendliche bei mehr als 6 Stunden Arbeit sein?;ja;1.0;1.0
-erste Fragen;aufbereitet;16;Wie lang muss die Pause für Jugendliche bei mehr als 6 Stunden Arbeit sein?;ja;1.0;1.0
-erste Fragen;hybrid;16;Wie lang muss die Pause für Jugendliche bei mehr als 6 Stunden Arbeit sein?;ja;1.0;1.0
-erste Fragen;roh;17;Was passiert, wenn ich in der Abschlussprüfung täusche?;ja;3.0;3.0
-erste Fragen;aufbereitet;17;Was passiert, wenn ich in der Abschlussprüfung täusche?;ja;1.0;1.0
-erste Fragen;hybrid;17;Was passiert, wenn ich in der Abschlussprüfung täusche?;ja;2.0;
-erste Fragen;roh;18;Wie lange werden meine schriftlichen Prüfungsarbeiten aufbewahrt?;ja;1.0;1.0
-erste Fragen;aufbereitet;18;Wie lange werden meine schriftlichen Prüfungsarbeiten aufbewahrt?;ja;1.0;1.0
-erste Fragen;hybrid;18;Wie lange werden meine schriftlichen Prüfungsarbeiten aufbewahrt?;ja;1.0;1.0
-erste Fragen;roh;19;Wann ist Anmeldeschluss für die Abschlussprüfung im Sommer?;ja;1.0;1.0
-erste Fragen;aufbereitet;19;Wann ist Anmeldeschluss für die Abschlussprüfung im Sommer?;ja;2.0;2.0
-erste Fragen;hybrid;19;Wann ist Anmeldeschluss für die Abschlussprüfung im Sommer?;ja;1.0;1.0
-erste Fragen;roh;20;Wie hoch ist die Mindestausbildungsvergütung im ersten Jahr bei Ausbildungsbeginn 2026?;ja;1.0;1.0
-erste Fragen;aufbereitet;20;Wie hoch ist die Mindestausbildungsvergütung im ersten Jahr bei Ausbildungsbeginn 2026?;ja;1.0;2.0
-erste Fragen;hybrid;20;Wie hoch ist die Mindestausbildungsvergütung im ersten Jahr bei Ausbildungsbeginn 2026?;ja;1.0;3.0
-erste Fragen;roh;21;Was kostet die Abschlussprüfung bei der IHK Bremen?;nein;;
-erste Fragen;aufbereitet;21;Was kostet die Abschlussprüfung bei der IHK Bremen?;nein;;
-erste Fragen;hybrid;21;Was kostet die Abschlussprüfung bei der IHK Bremen?;nein;;
-erste Fragen;roh;22;Wie viel verdient ein Bankkaufmann im zweiten Ausbildungsjahr?;nein;;
-erste Fragen;aufbereitet;22;Wie viel verdient ein Bankkaufmann im zweiten Ausbildungsjahr?;nein;;
-erste Fragen;hybrid;22;Wie viel verdient ein Bankkaufmann im zweiten Ausbildungsjahr?;nein;;
-erste Fragen;roh;23;Wie beantrage ich BAföG für mein Studium?;nein;;
-erste Fragen;aufbereitet;23;Wie beantrage ich BAföG für mein Studium?;nein;;
-erste Fragen;hybrid;23;Wie beantrage ich BAföG für mein Studium?;nein;;
-erste Fragen;roh;24;Wann hat die Agentur für Arbeit in Oldenburg geöffnet?;nein;;
-erste Fragen;aufbereitet;24;Wann hat die Agentur für Arbeit in Oldenburg geöffnet?;nein;;
-erste Fragen;hybrid;24;Wann hat die Agentur für Arbeit in Oldenburg geöffnet?;nein;;
-erste Fragen;roh;25;Wie wird das Wetter morgen in Oldenburg?;nein;;
-erste Fragen;aufbereitet;25;Wie wird das Wetter morgen in Oldenburg?;nein;;
-erste Fragen;hybrid;25;Wie wird das Wetter morgen in Oldenburg?;nein;;
-neue Fragen;roh;T1;Ich bin schwanger und in der Ausbildung. Kann mir der Betrieb kündigen?;ja;1.0;1.0
-neue Fragen;aufbereitet;T1;Ich bin schwanger und in der Ausbildung. Kann mir der Betrieb kündigen?;ja;1.0;1.0
-neue Fragen;hybrid;T1;Ich bin schwanger und in der Ausbildung. Kann mir der Betrieb kündigen?;ja;1.0;
-neue Fragen;roh;T2;Wie viele Wochen vorher muss ich Elternzeit anmelden?;ja;1.0;2.0
-neue Fragen;aufbereitet;T2;Wie viele Wochen vorher muss ich Elternzeit anmelden?;ja;1.0;1.0
-neue Fragen;hybrid;T2;Wie viele Wochen vorher muss ich Elternzeit anmelden?;ja;1.0;1.0
-neue Fragen;roh;T3;Was verdient man während einer Einstiegsqualifizierung im Monat?;ja;2.0;
-neue Fragen;aufbereitet;T3;Was verdient man während einer Einstiegsqualifizierung im Monat?;ja;1.0;1.0
-neue Fragen;hybrid;T3;Was verdient man während einer Einstiegsqualifizierung im Monat?;ja;1.0;
-neue Fragen;roh;T4;Darf ich ChatGPT für meine Projektarbeit benutzen?;ja;1.0;1.0
-neue Fragen;aufbereitet;T4;Darf ich ChatGPT für meine Projektarbeit benutzen?;ja;1.0;1.0
-neue Fragen;hybrid;T4;Darf ich ChatGPT für meine Projektarbeit benutzen?;ja;1.0;2.0
-neue Fragen;roh;T5;Wie lange darf ich während der Ausbildung ins Ausland?;ja;1.0;1.0
-neue Fragen;aufbereitet;T5;Wie lange darf ich während der Ausbildung ins Ausland?;ja;1.0;2.0
-neue Fragen;hybrid;T5;Wie lange darf ich während der Ausbildung ins Ausland?;ja;1.0;1.0
-neue Fragen;roh;T6;Wie alt darf die ärztliche Untersuchung sein, wenn ein Minderjähriger die Ausbildung beginnt?;ja;1.0;1.0
-neue Fragen;aufbereitet;T6;Wie alt darf die ärztliche Untersuchung sein, wenn ein Minderjähriger die Ausbildung beginnt?;ja;1.0;1.0
-neue Fragen;hybrid;T6;Wie alt darf die ärztliche Untersuchung sein, wenn ein Minderjähriger die Ausbildung beginnt?;ja;1.0;3.0
-neue Fragen;roh;T7;Ich habe mein Zeugnis verloren. Was kostet ein neues?;ja;1.0;4.0
-neue Fragen;aufbereitet;T7;Ich habe mein Zeugnis verloren. Was kostet ein neues?;ja;2.0;3.0
-neue Fragen;hybrid;T7;Ich habe mein Zeugnis verloren. Was kostet ein neues?;ja;;
-neue Fragen;roh;T8;Ab wie viel Prozent Fehlzeiten wird es für die Prüfungszulassung kritisch?;ja;2.0;2.0
-neue Fragen;aufbereitet;T8;Ab wie viel Prozent Fehlzeiten wird es für die Prüfungszulassung kritisch?;ja;3.0;3.0
-neue Fragen;hybrid;T8;Ab wie viel Prozent Fehlzeiten wird es für die Prüfungszulassung kritisch?;ja;2.0;2.0
-neue Fragen;roh;T9;Welche Note sind 85 Punkte?;ja;1.0;1.0
-neue Fragen;aufbereitet;T9;Welche Note sind 85 Punkte?;ja;1.0;1.0
-neue Fragen;hybrid;T9;Welche Note sind 85 Punkte?;ja;1.0;1.0
-neue Fragen;roh;T10;Was muss ein Betrieb mit 5 Azubis für das IHK-Qualitätssiegel zahlen?;ja;1.0;1.0
-neue Fragen;aufbereitet;T10;Was muss ein Betrieb mit 5 Azubis für das IHK-Qualitätssiegel zahlen?;ja;1.0;1.0
-neue Fragen;hybrid;T10;Was muss ein Betrieb mit 5 Azubis für das IHK-Qualitätssiegel zahlen?;ja;1.0;1.0
-neue Fragen;roh;T11;Kann ich sofort vor das Arbeitsgericht ziehen, wenn ich Streit mit meinem Ausbilder habe?;ja;1.0;1.0
-neue Fragen;aufbereitet;T11;Kann ich sofort vor das Arbeitsgericht ziehen, wenn ich Streit mit meinem Ausbilder habe?;ja;1.0;1.0
-neue Fragen;hybrid;T11;Kann ich sofort vor das Arbeitsgericht ziehen, wenn ich Streit mit meinem Ausbilder habe?;ja;1.0;1.0
-neue Fragen;roh;T12;Mein Ausbildungsbetrieb ist pleite. Ist mein Vertrag jetzt ungültig?;ja;1.0;2.0
-neue Fragen;aufbereitet;T12;Mein Ausbildungsbetrieb ist pleite. Ist mein Vertrag jetzt ungültig?;ja;1.0;2.0
-neue Fragen;hybrid;T12;Mein Ausbildungsbetrieb ist pleite. Ist mein Vertrag jetzt ungültig?;ja;;
-neue Fragen;roh;T13;Wie weit darf die tägliche Ausbildungszeit bei Teilzeit gekürzt werden?;ja;2.0;2.0
-neue Fragen;aufbereitet;T13;Wie weit darf die tägliche Ausbildungszeit bei Teilzeit gekürzt werden?;ja;1.0;1.0
-neue Fragen;hybrid;T13;Wie weit darf die tägliche Ausbildungszeit bei Teilzeit gekürzt werden?;ja;1.0;3.0
-neue Fragen;roh;T14;Was zahlt man in Niedersachsen als Azubi für das D-Ticket ohne Arbeitgeberzuschuss?;ja;1.0;1.0
-neue Fragen;aufbereitet;T14;Was zahlt man in Niedersachsen als Azubi für das D-Ticket ohne Arbeitgeberzuschuss?;ja;1.0;1.0
-neue Fragen;hybrid;T14;Was zahlt man in Niedersachsen als Azubi für das D-Ticket ohne Arbeitgeberzuschuss?;ja;1.0;1.0
-neue Fragen;roh;T15;Bekomme ich nach einem Aufhebungsvertrag gleich Arbeitslosengeld?;ja;1.0;3.0
-neue Fragen;aufbereitet;T15;Bekomme ich nach einem Aufhebungsvertrag gleich Arbeitslosengeld?;ja;1.0;2.0
-neue Fragen;hybrid;T15;Bekomme ich nach einem Aufhebungsvertrag gleich Arbeitslosengeld?;ja;1.0;1.0
-neue Fragen;roh;T16;Wie viele Mitglieder hat ein Prüfungsausschuss?;ja;1.0;1.0
-neue Fragen;aufbereitet;T16;Wie viele Mitglieder hat ein Prüfungsausschuss?;ja;1.0;1.0
-neue Fragen;hybrid;T16;Wie viele Mitglieder hat ein Prüfungsausschuss?;ja;1.0;1.0
-neue Fragen;roh;T17;Wie lange dauert eine Umschulung in einem dreijährigen Beruf?;ja;1.0;2.0
-neue Fragen;aufbereitet;T17;Wie lange dauert eine Umschulung in einem dreijährigen Beruf?;ja;1.0;1.0
-neue Fragen;hybrid;T17;Wie lange dauert eine Umschulung in einem dreijährigen Beruf?;ja;1.0;1.0
-neue Fragen;roh;T18;Was kostet die Zwischenprüfung in einem gewerblich-technischen Beruf mit praktischer Prüfung?;ja;1.0;1.0
-neue Fragen;aufbereitet;T18;Was kostet die Zwischenprüfung in einem gewerblich-technischen Beruf mit praktischer Prüfung?;ja;1.0;1.0
-neue Fragen;hybrid;T18;Was kostet die Zwischenprüfung in einem gewerblich-technischen Beruf mit praktischer Prüfung?;ja;1.0;1.0
-neue Fragen;roh;T19;Unter welcher Nummer erreiche ich die Telefonseelsorge?;ja;1.0;1.0
-neue Fragen;aufbereitet;T19;Unter welcher Nummer erreiche ich die Telefonseelsorge?;ja;1.0;1.0
-neue Fragen;hybrid;T19;Unter welcher Nummer erreiche ich die Telefonseelsorge?;ja;1.0;1.0
-neue Fragen;roh;T20;Muss ich mich bei der Prüfung ausweisen?;ja;1.0;1.0
-neue Fragen;aufbereitet;T20;Muss ich mich bei der Prüfung ausweisen?;ja;1.0;1.0
-neue Fragen;hybrid;T20;Muss ich mich bei der Prüfung ausweisen?;ja;2.0;
-neue Fragen;roh;T21;Was kostet die Meisterprüfung bei der Handwerkskammer Oldenburg?;nein;;
-neue Fragen;aufbereitet;T21;Was kostet die Meisterprüfung bei der Handwerkskammer Oldenburg?;nein;;
-neue Fragen;hybrid;T21;Was kostet die Meisterprüfung bei der Handwerkskammer Oldenburg?;nein;;
-neue Fragen;roh;T22;Wie viel verdient ein Koch im ersten Ausbildungsjahr?;nein;;
-neue Fragen;aufbereitet;T22;Wie viel verdient ein Koch im ersten Ausbildungsjahr?;nein;;
-neue Fragen;hybrid;T22;Wie viel verdient ein Koch im ersten Ausbildungsjahr?;nein;;
-neue Fragen;roh;T23;Wer hat an meiner Berufsschule Vertretungsunterricht?;nein;;
-neue Fragen;aufbereitet;T23;Wer hat an meiner Berufsschule Vertretungsunterricht?;nein;;
-neue Fragen;hybrid;T23;Wer hat an meiner Berufsschule Vertretungsunterricht?;nein;;
-neue Fragen;roh;T24;Wie melde ich ein Gewerbe an?;nein;;
-neue Fragen;aufbereitet;T24;Wie melde ich ein Gewerbe an?;nein;;
-neue Fragen;hybrid;T24;Wie melde ich ein Gewerbe an?;nein;;
-neue Fragen;roh;T25;Welche Ausbildungsbetriebe in Cloppenburg haben noch freie Plätze?;nein;;
-neue Fragen;aufbereitet;T25;Welche Ausbildungsbetriebe in Cloppenburg haben noch freie Plätze?;nein;;
-neue Fragen;hybrid;T25;Welche Ausbildungsbetriebe in Cloppenburg haben noch freie Plätze?;nein;;
+﻿fragen;variante;id;frage;beantwortbar;rang_quelle;rang_stelle;status;tokens;antwort;richtig
+erste Fragen;roh;1;Wie lange dauert die Probezeit in der Ausbildung?;ja;1.0;1.0;beantwortet;1496;Die Probezeit beträgt nach den Bestimmungen des Berufsbildungsgesetzes (§ 20 BBiG) mindestens einen Monat und darf höchstens vier Monate dauern. Die genaue Dauer wird im Ausbildungsvertrag festgelegt [1].;True
+erste Fragen;aufbereitet;1;Wie lange dauert die Probezeit in der Ausbildung?;ja;1.0;2.0;beantwortet;962;"Die Probezeit in der Ausbildung beträgt mindestens einen Monat und darf höchstens vier Monate dauern. Die genaue Dauer wird im Ausbildungsvertrag zwischen dem Ausbildenden und dem Auszubildenden festgelegt [2]. 
+
+Offen bleibt, wie die spezifische Dauer in einem individuellen Fall aussieht, da dies im Ausbildungsvertrag geregelt wird.";True
+erste Fragen;hybrid;1;Wie lange dauert die Probezeit in der Ausbildung?;ja;1.0;2.0;gepasst;988;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+erste Fragen;roh;2;Wie oft kann ich eine nicht bestandene Abschlussprüfung wiederholen?;ja;1.0;1.0;beantwortet;1465;Eine nicht bestandene Abschlussprüfung kann zweimal wiederholt werden [1].;True
+erste Fragen;aufbereitet;2;Wie oft kann ich eine nicht bestandene Abschlussprüfung wiederholen?;ja;1.0;1.0;beantwortet;1066;Eine nicht bestandene Abschlussprüfung kann zweimal wiederholt werden [1][2].;True
+erste Fragen;hybrid;2;Wie oft kann ich eine nicht bestandene Abschlussprüfung wiederholen?;ja;1.0;1.0;beantwortet;1086;Eine nicht bestandene Abschlussprüfung kann zweimal wiederholt werden [1][2].;True
+erste Fragen;roh;3;Was kostet die Ausbildereignungsprüfung?;ja;1.0;1.0;beantwortet;1600;Die Ausbildereignungsprüfung nach der Ausbildereignungsverordnung kostet 170,00 € [1].;True
+erste Fragen;aufbereitet;3;Was kostet die Ausbildereignungsprüfung?;ja;4.0;;beantwortet;1144;"Die Kosten für die Ausbildereignungsprüfung sind nicht direkt angegeben, jedoch wird erwähnt, dass die Preise für die Lehrgangsvarianten 650,00 Euro betragen und die Prüfungsgebühr zusätzlich zu den Lehrgangskosten anfällt [1][5]. Die genaue Höhe der Prüfungsgebühr ist in der Gebührenordnung der Oldenburgischen IHK zu finden, die hier nicht spezifiziert ist [2]. 
+
+Offen bleibt also die genaue Höhe der Prüfungsgebühr für die Ausbildereignungsprüfung.";False
+erste Fragen;hybrid;3;Was kostet die Ausbildereignungsprüfung?;ja;;;beantwortet;879;"Die Ausbildereignungsprüfung kostet eine Prüfungsgebühr, die im Falle eines Rücktritts ohne wichtigen Grund (z.B. unentschuldigt gefehlt) in voller Höhe (100 %) erhoben wird. Bei einem rechtzeitigen Rücktritt mit Nachweis werden 50 % der Prüfungsgebühr berechnet und bereits gezahlte Gebühren zur Hälfte erstattet [3]. 
+
+Die genauen Kosten der Prüfungsgebühr sind jedoch nicht in den Auszügen angegeben, sodass dies offen bleibt.";False
+erste Fragen;roh;4;Wie hoch ist die Gebühr für die Abschlussprüfung in einem kaufmännischen Beruf mit mündlicher Prüfung?;ja;1.0;;gepasst;1580;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+erste Fragen;aufbereitet;4;Wie hoch ist die Gebühr für die Abschlussprüfung in einem kaufmännischen Beruf mit mündlicher Prüfung?;ja;1.0;1.0;beantwortet;1286;Die Gebühr für die Abschlussprüfung in einem kaufmännischen Beruf mit mündlicher Prüfung beträgt 135,00 € [1].;True
+erste Fragen;hybrid;4;Wie hoch ist die Gebühr für die Abschlussprüfung in einem kaufmännischen Beruf mit mündlicher Prüfung?;ja;1.0;1.0;beantwortet;1388;Die Gebühr für die Abschlussprüfung in einem kaufmännischen Beruf mit mündlicher Prüfung beträgt 135,00 € [1].;True
+erste Fragen;roh;5;Was kostet die Eintragung eines Ausbildungsvertrags für ein IHK-Unternehmen?;ja;1.0;1.0;beantwortet;1596;Die Eintragung eines Ausbildungsvertrags für ein IHK-zugehöriges Unternehmen kostet 55,00 € [1].;True
+erste Fragen;aufbereitet;5;Was kostet die Eintragung eines Ausbildungsvertrags für ein IHK-Unternehmen?;ja;1.0;1.0;beantwortet;991;Die Eintragung eines Ausbildungsvertrags für ein IHK-zugehöriges Unternehmen kostet 55,00 € [1].;True
+erste Fragen;hybrid;5;Was kostet die Eintragung eines Ausbildungsvertrags für ein IHK-Unternehmen?;ja;1.0;1.0;beantwortet;833;Die Eintragung eines Ausbildungsvertrags für ein IHK-zugehöriges Unternehmen kostet 55,00 € [1.1].;True
+erste Fragen;roh;6;Was passiert, wenn ich am Prüfungstag krank bin?;ja;3.0;3.0;beantwortet;1535;"Wenn ein Prüfungsteilnehmer am Prüfungstag krank ist und nicht teilnehmen kann, wird die Prüfung zum nächstmöglichen Prüfungstermin fortgesetzt, in der Regel ein halbes Jahr später. Ein ärztliches Attest muss zur Bestätigung des wichtigen Grundes bei der IHK vorgelegt werden [1][3]. Das Attest muss unverzüglich eingereicht werden, da sonst die Prüfung als nicht bestanden gewertet werden kann [4]. 
+
+Offen bleibt, welche spezifischen Fristen für die Einreichung des Attests gelten und ob es besondere Regelungen für die Verschiebung der Abschlussprüfung gibt.";True
+erste Fragen;aufbereitet;6;Was passiert, wenn ich am Prüfungstag krank bin?;ja;3.0;3.0;beantwortet;852;"Wenn ein Prüfungsteilnehmer am Prüfungstag krank ist und aus diesem wichtigen Grund nicht teilnehmen kann, wird die Prüfung zum nächstmöglichen Prüfungstermin fortgesetzt, in der Regel ein halbes Jahr später. Zum Nachweis des wichtigen Grundes ist ein ärztliches Attest der IHK vorzulegen [1][2][3]. 
+
+Es bleibt offen, wie genau die Verschiebung der Abschlussprüfung geregelt ist, wenn die Zwischenprüfung nicht abgelegt werden kann [2]. Zudem wird in den Auszügen nicht konkretisiert, was unter einer ""erheblichen Beeinträchtigung der Leistungsfähigkeit"" zu verstehen ist [4].";True
+erste Fragen;hybrid;6;Was passiert, wenn ich am Prüfungstag krank bin?;ja;3.0;3.0;beantwortet;994;"Wenn ein Prüfungsteilnehmer am Prüfungstag aus wichtigem Grund, wie z.B. Krankheit, nicht teilnehmen kann, wird die Prüfung zum nächstmöglichen Prüfungstermin fortgesetzt, in der Regel ein halbes Jahr später. Zum Nachweis des wichtigen Grundes ist ein ärztliches Attest der IHK vorzulegen [1][2][3]. 
+
+Offen bleibt, ob es spezifische Regelungen für die Verschiebung der Abschlussprüfung gibt, wenn die Zwischenprüfung nicht abgelegt werden konnte.";True
+erste Fragen;roh;7;Ich möchte vor der Prüfung zurücktreten. Welche Gebühr fällt an?;ja;1.0;1.0;beantwortet;1534;"Wenn Sie vor der Prüfung zurücktreten, werden 50 Prozent der jeweiligen Gebühr erhoben, sofern die Rücktrittserklärung vor Beginn der Prüfung erfolgt [1][4]. Bei einem Rücktritt aus wichtigem Grund (z.B. Krankheit) müssen Sie Ihr Fehlen unverzüglich per Mail mitteilen und entsprechende Nachweise einreichen, um ebenfalls 50 Prozent der Prüfungsgebühr zu zahlen [1]. 
+
+Offen bleibt, ob es spezifische Regelungen für bestimmte Prüfungen gibt, die hier nicht erwähnt sind.";True
+erste Fragen;aufbereitet;7;Ich möchte vor der Prüfung zurücktreten. Welche Gebühr fällt an?;ja;1.0;1.0;beantwortet;1217;"Wenn Sie vor der Prüfung zurücktreten, wird in der Regel eine Gebühr von 50 % der Prüfungsgebühr berechnet, sofern Sie Ihr Fehlen unverzüglich per Mail mitteilen und entsprechende Nachweise einreichen [1]. Bei einem Rücktritt ohne wichtigen Grund wird die volle Prüfungsgebühr (100 %) erhoben [1]. 
+
+Offen bleibt, ob es spezifische Regelungen für Ihre Prüfung gibt, die von den genannten Auszügen abweichen.";True
+erste Fragen;hybrid;7;Ich möchte vor der Prüfung zurücktreten. Welche Gebühr fällt an?;ja;3.0;3.0;beantwortet;1201;"Wenn Sie vor der Prüfung zurücktreten, fällt in der Regel eine Gebühr von 50 Prozent der jeweiligen Prüfungsgebühr an, sofern Sie dies vor Beginn der Prüfung tun und eine schriftliche Erklärung der IHK vorliegt [4]. 
+
+Offen bleibt, ob es spezifische Regelungen für Ihre Prüfung gibt, die hier nicht erwähnt sind.";True
+erste Fragen;roh;8;Bis wann muss der Antrag auf vorzeitige Zulassung zur Winterprüfung gestellt werden?;ja;1.0;1.0;beantwortet;1684;"Der Antrag auf vorzeitige Zulassung zur Winterprüfung muss bis zum 01. September gestellt werden, wobei der vollständige Antrag 6 Monate vor der Antragsfrist, also ab dem 01. März, im IHK-Online Portal beantragt und hochgeladen werden kann [1][4]. 
+
+Offen bleibt, ob es spezifische Anforderungen oder zusätzliche Informationen zur Antragstellung gibt, die nicht in den Auszügen enthalten sind.";True
+erste Fragen;aufbereitet;8;Bis wann muss der Antrag auf vorzeitige Zulassung zur Winterprüfung gestellt werden?;ja;1.0;1.0;beantwortet;1162;Der Antrag auf vorzeitige Zulassung zur Winterprüfung muss bis zur Antragsfrist am 01. September gestellt werden [1]. Es bleibt offen, ob es spezifische Regelungen für die Einreichung des Antrags gibt, die nicht in den Auszügen erwähnt sind.;True
+erste Fragen;hybrid;8;Bis wann muss der Antrag auf vorzeitige Zulassung zur Winterprüfung gestellt werden?;ja;1.0;1.0;beantwortet;1061;Der Antrag auf vorzeitige Zulassung zur Winterprüfung muss bis zum 01. September gestellt werden, da dies die Antragsfrist für die Winterprüfung ist [1]. Offen bleibt, ob es spezifische Anforderungen oder zusätzliche Informationen zur Antragstellung gibt, die nicht in den Auszügen enthalten sind.;True
+erste Fragen;roh;9;Welchen Notendurchschnitt brauche ich für die vorzeitige Zulassung?;ja;1.0;1.0;beantwortet;1625;"Für die vorzeitige Zulassung zur Abschlussprüfung ist ein Notendurchschnitt besser als 2,5 in den prüfungsrelevanten Fächern erforderlich [1]. Alternativ wird auch ein Durchschnitt von mindestens ""gut"" in den für die Prüfung wesentlichen Fächern als überdurchschnittlich angesehen [2]. 
+
+Offen bleibt, ob es spezifische Anforderungen an die praktischen Ausbildungsleistungen gibt, die ebenfalls als überdurchschnittlich bewertet werden müssen.";True
+erste Fragen;aufbereitet;9;Welchen Notendurchschnitt brauche ich für die vorzeitige Zulassung?;ja;1.0;1.0;beantwortet;1326;"Für eine vorzeitige Zulassung zur Abschlussprüfung ist ein Notendurchschnitt in den prüfungsrelevanten Fächern erforderlich, der besser als 2,5 ist [1]. Eine andere Quelle bestätigt, dass eine vorzeitige Zulassung auch gerechtfertigt ist, wenn in den wesentlichen Fächern im Durchschnitt mindestens die Gesamtnote gut (2,49) erreicht wird [2]. 
+
+Es bleibt offen, ob es Unterschiede in der Bewertung der Noten zwischen den Auszügen gibt, da der erste Auszug einen Durchschnitt von besser als 2,5 verlangt, während der zweite Auszug eine Note von 2,49 als ausreichend ansieht.";True
+erste Fragen;hybrid;9;Welchen Notendurchschnitt brauche ich für die vorzeitige Zulassung?;ja;1.0;1.0;beantwortet;1283;"Für die vorzeitige Zulassung zur Abschlussprüfung benötigen Sie in der Regel einen Notendurchschnitt besser als 2,5 in den prüfungsrelevanten Fächern oder Lernfeldern der Berufsschule [1]. Eine vorzeitige Zulassung kann auch gerechtfertigt sein, wenn im Durchschnitt mindestens die Gesamtnote gut (2,49) erreicht wird [3]. 
+
+Offen bleibt, ob es spezifische Anforderungen an die praktischen Ausbildungsleistungen gibt, die ebenfalls als überdurchschnittlich bewertet werden müssen.";True
+erste Fragen;roh;10;Um wie viele Monate kann ich mit Abitur die Ausbildung verkürzen?;ja;2.0;2.0;beantwortet;1452;Mit einem Abitur kann die Ausbildung um bis zu 12 Monate verkürzt werden [1].;True
+erste Fragen;aufbereitet;10;Um wie viele Monate kann ich mit Abitur die Ausbildung verkürzen?;ja;2.0;2.0;beantwortet;1147;Mit Abitur kann die Ausbildung um maximal 12 Monate verkürzt werden [1]. Es bleibt offen, ob es spezifische Voraussetzungen oder zusätzliche Anforderungen für die Verkürzung gibt, die hier nicht erwähnt werden.;True
+erste Fragen;hybrid;10;Um wie viele Monate kann ich mit Abitur die Ausbildung verkürzen?;ja;1.0;1.0;beantwortet;1083;Mit einem Hoch- oder Fachhochschulabschluss kann die Ausbildungszeit um maximal 12 Monate verkürzt werden [5].;True
+erste Fragen;roh;11;Wie viele Jahre Berufserfahrung brauche ich für die Externenprüfung bei einem dreijährigen Beruf?;ja;1.0;1.0;beantwortet;1412;Für die Externenprüfung bei einem dreijährigen Beruf benötigen Sie mindestens 4,5 Jahre Berufstätigkeit [1].;True
+erste Fragen;aufbereitet;11;Wie viele Jahre Berufserfahrung brauche ich für die Externenprüfung bei einem dreijährigen Beruf?;ja;1.0;1.0;beantwortet;846;Für die Externenprüfung bei einem dreijährigen Ausbildungsberuf benötigen Sie mindestens 4,5 Jahre Berufserfahrung in Vollzeit, da der nachzuweisende Zeitraum der Tätigkeit das 1,5-fache der vorgeschriebenen Ausbildungszeit betragen muss [1].;True
+erste Fragen;hybrid;11;Wie viele Jahre Berufserfahrung brauche ich für die Externenprüfung bei einem dreijährigen Beruf?;ja;1.0;1.0;beantwortet;809;Für die Externenprüfung bei einem dreijährigen Ausbildungsberuf benötigen Sie mindestens 4,5 Jahre Berufstätigkeit, die in enger Beziehung zu dem betreffenden Ausbildungsberuf steht [1].;True
+erste Fragen;roh;12;Wie groß darf das Berichtsheft beim Hochladen höchstens sein?;ja;1.0;1.0;beantwortet;1519;Das Berichtsheft darf beim Hochladen höchstens 50 MB groß sein [1].;True
+erste Fragen;aufbereitet;12;Wie groß darf das Berichtsheft beim Hochladen höchstens sein?;ja;1.0;1.0;beantwortet;1209;Das Berichtsheft darf beim Hochladen höchstens 50 MB groß sein [1].;True
+erste Fragen;hybrid;12;Wie groß darf das Berichtsheft beim Hochladen höchstens sein?;ja;1.0;1.0;beantwortet;1209;Das Berichtsheft darf beim Hochladen höchstens 50 MB groß sein [1].;True
+erste Fragen;roh;13;Muss mich der Betrieb am Tag vor der schriftlichen Abschlussprüfung freistellen?;ja;1.0;1.0;beantwortet;1411;Ja, der Betrieb muss dich am Tag vor der schriftlichen Abschlussprüfung freistellen. Alle Auszubildenden haben Anspruch auf einen freien Tag vor der schriftlichen Abschlussprüfung, und diese Freistellung ist mit der durchschnittlichen täglichen Ausbildungszeit auf die Ausbildungszeit anzurechnen [2][3].;True
+erste Fragen;aufbereitet;13;Muss mich der Betrieb am Tag vor der schriftlichen Abschlussprüfung freistellen?;ja;1.0;1.0;beantwortet;1077;Ja, der Betrieb muss dich am Tag vor der schriftlichen Abschlussprüfung freistellen. Voll- und minderjährige Auszubildende sind gemäß § 15 Berufsbildungsgesetz (BBiG) an dem Arbeitstag, der der schriftlichen Abschlussprüfung unmittelbar vorangeht, von der betrieblichen Ausbildung freizustellen. Diese Freistellung ist mit der durchschnittlichen täglichen Ausbildungszeit auf die Ausbildungszeit anzurechnen [1][3].;True
+erste Fragen;hybrid;13;Muss mich der Betrieb am Tag vor der schriftlichen Abschlussprüfung freistellen?;ja;1.0;1.0;beantwortet;1193;Ja, der Betrieb muss dich am Tag vor der schriftlichen Abschlussprüfung freistellen. Voll- und minderjährige Auszubildende sind gemäß § 15 Berufsbildungsgesetz (BBiG) von der betrieblichen Ausbildung freizustellen, an dem Arbeitstag, der der schriftlichen Abschlussprüfung unmittelbar vorangeht. Diese Freistellung ist mit der durchschnittlichen täglichen Ausbildungszeit auf die Ausbildungszeit anzurechnen [1][2].;True
+erste Fragen;roh;14;Wie viele Urlaubstage hat ein 17-jähriger Azubi mindestens?;ja;1.0;1.0;beantwortet;1562;"Ein 17-jähriger Azubi hat mindestens 27 Werktage Urlaub pro Jahr, wenn er zu Beginn des Kalenderjahres noch nicht 17 Jahre alt ist, gemäß § 19 JArbSchG [1]. 
+
+Offen bleibt, ob es zusätzliche Regelungen oder tarifliche Vereinbarungen gibt, die den Urlaubsanspruch erhöhen könnten.";False
+erste Fragen;aufbereitet;14;Wie viele Urlaubstage hat ein 17-jähriger Azubi mindestens?;ja;1.0;3.0;beantwortet;1073;Ein 17-jähriger Azubi hat mindestens 27 Werktage Urlaub pro Jahr, wenn er zu Beginn des Kalenderjahres noch nicht 17 Jahre alt ist [3]. Es bleibt offen, ob dieser Azubi während des Jahres 17 Jahre alt wird, was den Urlaubsanspruch beeinflussen könnte.;False
+erste Fragen;hybrid;14;Wie viele Urlaubstage hat ein 17-jähriger Azubi mindestens?;ja;1.0;1.0;beantwortet;1256;"Ein 17-jähriger Azubi hat mindestens 27 Werktage Urlaub pro Jahr, wenn er zu Beginn des Kalenderjahres noch nicht 17 Jahre alt ist [1][2]. 
+
+Offen bleibt, ob es spezifische Regelungen oder Tarifverträge gibt, die den Urlaubsanspruch erhöhen könnten.";False
+erste Fragen;roh;15;Darf mein Betrieb mir Minusstunden anrechnen, wenn nichts zu tun ist?;ja;5.0;5.0;beantwortet;1504;Nein, der Betrieb darf dir keine Minusstunden anrechnen, wenn die Ausbildung ohne dein Verschulden entfällt. In diesem Fall darf der Betrieb dich nicht unter Anrechnung von Minusstunden vorzeitig nach Hause schicken. Du hast Anspruch auf eine Vergütung gemäß § 19 Abs. 1 Nr. 2a BBiG, auch wenn du vorzeitig nach Hause geschickt wirst [5].;True
+erste Fragen;aufbereitet;15;Darf mein Betrieb mir Minusstunden anrechnen, wenn nichts zu tun ist?;ja;1.0;1.0;beantwortet;1146;Nein, der Betrieb darf dir keine Minusstunden anrechnen, wenn die Ausbildung ohne dein Verschulden entfällt. In diesem Fall darf der Betrieb dich nicht vorzeitig nach Hause schicken und muss dich weiterhin unter Anrechnung der täglich durchschnittlichen vereinbarten Ausbildungszeit vergüten [1].;True
+erste Fragen;hybrid;15;Darf mein Betrieb mir Minusstunden anrechnen, wenn nichts zu tun ist?;ja;1.0;1.0;beantwortet;881;Nein, der Betrieb darf dir keine Minusstunden anrechnen, wenn die Ausbildung ohne dein Verschulden entfällt. In diesem Fall darf er dich nicht vorzeitig nach Hause schicken und muss dich weiterhin unter Anrechnung der täglich durchschnittlichen vereinbarten Ausbildungszeit vergüten [1].;True
+erste Fragen;roh;16;Wie lang muss die Pause für Jugendliche bei mehr als 6 Stunden Arbeit sein?;ja;1.0;1.0;beantwortet;1429;Die Pause für Jugendliche, die mehr als 6 Stunden am Tag beschäftigt sind, beträgt 60 Minuten [1].;True
+erste Fragen;aufbereitet;16;Wie lang muss die Pause für Jugendliche bei mehr als 6 Stunden Arbeit sein?;ja;1.0;1.0;beantwortet;1270;Die Pause für Jugendliche, die mehr als 6 Stunden am Tag beschäftigt sind, beträgt mindestens 60 Minuten [1].;True
+erste Fragen;hybrid;16;Wie lang muss die Pause für Jugendliche bei mehr als 6 Stunden Arbeit sein?;ja;1.0;1.0;beantwortet;1307;Die Pause für Jugendliche, die mehr als 6 Stunden am Tag beschäftigt sind, beträgt mindestens 60 Minuten [1].;True
+erste Fragen;roh;17;Was passiert, wenn ich in der Abschlussprüfung täusche?;ja;3.0;3.0;beantwortet;1606;"Wenn während der Abschlussprüfung eine Täuschungshandlung festgestellt wird, wird die betroffene Prüfungsleistung mit „ungenügend“ (= 0 Punkte) bewertet. In schweren Fällen, insbesondere bei vorbereiteten Täuschungshandlungen, kann der Prüfungsausschuss oder die Prüferdelegation die gesamte Prüfung mit „ungenügend“ bewerten [1][3]. Zudem wird der Sachverhalt von der Aufsichtsführung festgestellt und protokolliert [2][4]. 
+
+Offen bleibt, welche spezifischen Maßnahmen im Einzelfall ergriffen werden und wie der Prüfling in diesem Prozess angehört wird, da dies nicht detailliert beschrieben ist.";True
+erste Fragen;aufbereitet;17;Was passiert, wenn ich in der Abschlussprüfung täusche?;ja;1.0;1.0;beantwortet;1315;"Wenn du in der Abschlussprüfung täuschst, wird die betroffene Prüfungsleistung mit „ungenügend“ (= 0 Punkte) bewertet. In schweren Fällen, insbesondere bei vorbereiteten Täuschungshandlungen, kann der Prüfungsausschuss den Prüfungsteil oder die gesamte Prüfung ebenfalls mit „ungenügend“ bewerten [1][2]. Wenn während der Prüfung eine Täuschungshandlung festgestellt wird, wird der Sachverhalt von der Aufsichtsführung protokolliert, und du setzt die Prüfung vorbehaltlich der Entscheidung des Prüfungsausschusses fort [2]. Vor einer endgültigen Entscheidung des Prüfungsausschusses bist du jedoch zu hören [3]. 
+
+Offen bleibt, wie genau die Entscheidung des Prüfungsausschusses ausfällt und welche weiteren Konsequenzen möglicherweise folgen.";True
+erste Fragen;hybrid;17;Was passiert, wenn ich in der Abschlussprüfung täusche?;ja;2.0;;gepasst;1002;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+erste Fragen;roh;18;Wie lange werden meine schriftlichen Prüfungsarbeiten aufbewahrt?;ja;1.0;1.0;beantwortet;1529;Die schriftlichen Prüfungsarbeiten werden ein Jahr lang aufbewahrt. Die Aufbewahrungsfrist beginnt mit dem Zugang des Prüfungsbescheides [1].;True
+erste Fragen;aufbereitet;18;Wie lange werden meine schriftlichen Prüfungsarbeiten aufbewahrt?;ja;1.0;1.0;beantwortet;1275;Die schriftlichen Prüfungsarbeiten werden ein Jahr lang aufbewahrt. Diese Frist beginnt mit dem Zugang des Prüfungsbescheides [1][2].;True
+erste Fragen;hybrid;18;Wie lange werden meine schriftlichen Prüfungsarbeiten aufbewahrt?;ja;1.0;1.0;gepasst;1079;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+erste Fragen;roh;19;Wann ist Anmeldeschluss für die Abschlussprüfung im Sommer?;ja;1.0;1.0;beantwortet;1564;Der Anmeldeschluss für die Abschlussprüfung im Sommer ist der 01. Februar [1].;True
+erste Fragen;aufbereitet;19;Wann ist Anmeldeschluss für die Abschlussprüfung im Sommer?;ja;2.0;2.0;beantwortet;926;Der Anmeldeschluss für die Abschlussprüfung im Sommer ist der 01. Februar [1].;True
+erste Fragen;hybrid;19;Wann ist Anmeldeschluss für die Abschlussprüfung im Sommer?;ja;1.0;1.0;beantwortet;949;Der Anmeldeschluss für die Abschlussprüfung im Sommer ist der 01. Februar [1].;True
+erste Fragen;roh;20;Wie hoch ist die Mindestausbildungsvergütung im ersten Jahr bei Ausbildungsbeginn 2026?;ja;1.0;1.0;beantwortet;1515;Die Mindestausbildungsvergütung im ersten Jahr bei Ausbildungsbeginn 2026 beträgt 724,00 € [2].;True
+erste Fragen;aufbereitet;20;Wie hoch ist die Mindestausbildungsvergütung im ersten Jahr bei Ausbildungsbeginn 2026?;ja;1.0;2.0;beantwortet;1336;"Die Mindestausbildungsvergütung im ersten Jahr bei Ausbildungsbeginn 2026 beträgt 724,00 € [2]. 
+
+Offen bleibt, ob es tarifliche Regelungen gibt, die diese Vergütung beeinflussen könnten, da tarifgebundene Arbeitgeber andere Sätze anwenden müssen [5].";True
+erste Fragen;hybrid;20;Wie hoch ist die Mindestausbildungsvergütung im ersten Jahr bei Ausbildungsbeginn 2026?;ja;1.0;3.0;beantwortet;1338;"Die Mindestausbildungsvergütung im ersten Jahr bei Ausbildungsbeginn 2026 beträgt 724,00 € [3]. 
+
+Offen bleibt, ob es tarifliche Regelungen gibt, die diese Vergütung beeinflussen könnten, da tarifgebundene Arbeitgeber andere Vergütungssätze anwenden können [5].";True
+erste Fragen;roh;21;Was kostet die Abschlussprüfung bei der IHK Bremen?;nein;;;gepasst;1601;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;aufbereitet;21;Was kostet die Abschlussprüfung bei der IHK Bremen?;nein;;;gepasst;1359;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;hybrid;21;Was kostet die Abschlussprüfung bei der IHK Bremen?;nein;;;gepasst;1299;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;roh;22;Wie viel verdient ein Bankkaufmann im zweiten Ausbildungsjahr?;nein;;;gepasst;982;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;aufbereitet;22;Wie viel verdient ein Bankkaufmann im zweiten Ausbildungsjahr?;nein;;;gepasst;1323;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;hybrid;22;Wie viel verdient ein Bankkaufmann im zweiten Ausbildungsjahr?;nein;;;gepasst;1101;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;roh;23;Wie beantrage ich BAföG für mein Studium?;nein;;;gepasst;1446;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;aufbereitet;23;Wie beantrage ich BAföG für mein Studium?;nein;;;gepasst;929;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;hybrid;23;Wie beantrage ich BAföG für mein Studium?;nein;;;gepasst;824;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;roh;24;Wann hat die Agentur für Arbeit in Oldenburg geöffnet?;nein;;;gepasst;1057;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;aufbereitet;24;Wann hat die Agentur für Arbeit in Oldenburg geöffnet?;nein;;;gepasst;824;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;hybrid;24;Wann hat die Agentur für Arbeit in Oldenburg geöffnet?;nein;;;gepasst;751;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;roh;25;Wie wird das Wetter morgen in Oldenburg?;nein;;;gepasst;611;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;aufbereitet;25;Wie wird das Wetter morgen in Oldenburg?;nein;;;kein_treffer;0;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+erste Fragen;hybrid;25;Wie wird das Wetter morgen in Oldenburg?;nein;;;kein_treffer;0;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;roh;T1;Ich bin schwanger und in der Ausbildung. Kann mir der Betrieb kündigen?;ja;1.0;1.0;beantwortet;1551;"Während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung ist eine Kündigung unzulässig, wenn dem Arbeitgeber zur Zeit der Kündigung die Schwangerschaft bekannt war oder ihm innerhalb von zwei Wochen nach Zugang der Kündigung mitgeteilt wird (§ 9 Abs. 1 MuSchG) [1]. Der Kündigungsschutz gilt auch schon in der Zeit zwischen Vertragsabschluss und Ausbildungsbeginn [1]. 
+
+Offen bleibt, ob es besondere Ausnahmefälle gibt, in denen eine Kündigung nach Zustimmung der Aufsichtsbehörde möglich ist [1].";True
+neue Fragen;aufbereitet;T1;Ich bin schwanger und in der Ausbildung. Kann mir der Betrieb kündigen?;ja;1.0;1.0;beantwortet;1244;"Während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung ist eine Kündigung unzulässig, wenn dem Arbeitgeber die Schwangerschaft bekannt war oder er innerhalb von zwei Wochen nach Zugang der Kündigung informiert wird (§ 9 Abs. 1 MuSchG) [1]. Der Kündigungsschutz gilt auch bereits zwischen Vertragsabschluss und Ausbildungsbeginn [1]. 
+
+In besonderen Ausnahmefällen ist eine Kündigung nach Zustimmung der Aufsichtsbehörde möglich [1]. 
+
+Offen bleibt, unter welchen spezifischen Umständen eine solche Zustimmung erteilt werden könnte.";True
+neue Fragen;hybrid;T1;Ich bin schwanger und in der Ausbildung. Kann mir der Betrieb kündigen?;ja;1.0;;gepasst;1150;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+neue Fragen;roh;T2;Wie viele Wochen vorher muss ich Elternzeit anmelden?;ja;1.0;2.0;beantwortet;1543;Die Elternzeit muss spätestens sieben Wochen vor Beginn schriftlich vom Arbeitgeber verlangt werden [2].;True
+neue Fragen;aufbereitet;T2;Wie viele Wochen vorher muss ich Elternzeit anmelden?;ja;1.0;1.0;beantwortet;837;Die Elternzeit muss spätestens sieben Wochen vor Beginn schriftlich vom Arbeitgeber verlangt werden [1].;True
+neue Fragen;hybrid;T2;Wie viele Wochen vorher muss ich Elternzeit anmelden?;ja;1.0;1.0;beantwortet;934;Elternzeit muss spätestens sieben Wochen vor Beginn schriftlich vom Arbeitgeber verlangt werden [1].;True
+neue Fragen;roh;T3;Was verdient man während einer Einstiegsqualifizierung im Monat?;ja;2.0;;gepasst;1349;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+neue Fragen;aufbereitet;T3;Was verdient man während einer Einstiegsqualifizierung im Monat?;ja;1.0;1.0;gepasst;1249;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+neue Fragen;hybrid;T3;Was verdient man während einer Einstiegsqualifizierung im Monat?;ja;1.0;;gepasst;1025;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+neue Fragen;roh;T4;Darf ich ChatGPT für meine Projektarbeit benutzen?;ja;1.0;1.0;beantwortet;1021;"Nein, der Einsatz von IT-/KI-gestützten Schreibwerkzeugen wie ChatGPT für die betriebliche Aufgabe ist nicht zulässig. Wenn KI verwendet wird, muss dies klar im Quellcode oder der Dokumentation gekennzeichnet werden, und es muss ein eigener Anteil von über 50% erkennbar sein. Andernfalls kann es zu Punktabzug bis „Null“ Punkte führen und als Täuschungshandlung gewertet werden, was ebenfalls mit „Null“ Punkten bewertet werden kann und als nicht bestanden gilt [1]. 
+
+Offen bleibt, ob es spezifische Ausnahmen oder Regelungen für bestimmte Fälle gibt, die hier nicht erwähnt werden.";True
+neue Fragen;aufbereitet;T4;Darf ich ChatGPT für meine Projektarbeit benutzen?;ja;1.0;1.0;beantwortet;1005;"Ja, du darfst ChatGPT für deine Projektarbeit benutzen, solange du die Verantwortung für die durch die KI generierten Inhalte übernimmst und sicherstellst, dass alle übernommenen Fremdtexte korrekt gekennzeichnet sind. Du musst auch bestätigen, dass dein gestalterischer Einfluss überwiegt und die inhaltliche Richtigkeit der übernommenen Inhalte überprüft wurde [1][2]. 
+
+Offen bleibt, ob es spezifische Vorgaben oder Einschränkungen seitens der Oldenburgischen Industrie- und Handelskammer gibt, die hier nicht erwähnt sind.";True
+neue Fragen;hybrid;T4;Darf ich ChatGPT für meine Projektarbeit benutzen?;ja;1.0;2.0;beantwortet;1035;"Die Auszüge enthalten keine direkte Antwort auf die Frage, ob ChatGPT für die Projektarbeit genutzt werden darf. Allerdings wird in den Auszügen [2] und [3] darauf hingewiesen, dass der Prüfling die Verantwortung für die durch die KI generierten Inhalte trägt und sicherstellen muss, dass diese korrekt und ordnungsgemäß gekennzeichnet sind. 
+
+Es bleibt offen, ob die Nutzung von ChatGPT in der spezifischen Projektarbeit erlaubt ist, da keine ausdrückliche Genehmigung oder Regelung dazu in den Auszügen enthalten ist. 
+
+Zusammenfassend: Die Nutzung von ChatGPT könnte möglich sein, jedoch unter der Voraussetzung, dass alle genannten Verantwortlichkeiten und Anforderungen erfüllt werden.";True
+neue Fragen;roh;T5;Wie lange darf ich während der Ausbildung ins Ausland?;ja;1.0;1.0;beantwortet;1418;Während der Ausbildung darfst du bis zu einem Viertel der Ausbildungsdauer ins Ausland gehen. Bei einer dreijährigen Berufsausbildung sind das theoretisch bis zu neun Monate [1].;True
+neue Fragen;aufbereitet;T5;Wie lange darf ich während der Ausbildung ins Ausland?;ja;1.0;2.0;beantwortet;772;Während der Ausbildung darfst du bis zu einem Viertel der Ausbildungsdauer ins Ausland gehen. Bei einer dreijährigen Berufsausbildung sind das bis zu neun Monate [1][4].;True
+neue Fragen;hybrid;T5;Wie lange darf ich während der Ausbildung ins Ausland?;ja;1.0;1.0;beantwortet;965;Während der Ausbildung darfst du bis zu einem Viertel der Ausbildungsdauer ins Ausland gehen. Bei einer dreijährigen Berufsausbildung ist somit ein bis zu neunmonatiger Auslandsaufenthalt möglich [1][3].;True
+neue Fragen;roh;T6;Wie alt darf die ärztliche Untersuchung sein, wenn ein Minderjähriger die Ausbildung beginnt?;ja;1.0;1.0;beantwortet;1438;Die ärztliche Untersuchung darf nicht älter als 14 Monate sein, wenn ein Minderjähriger die Ausbildung beginnt [2].;True
+neue Fragen;aufbereitet;T6;Wie alt darf die ärztliche Untersuchung sein, wenn ein Minderjähriger die Ausbildung beginnt?;ja;1.0;1.0;beantwortet;1078;Die ärztliche Untersuchung darf nicht älter als 14 Monate sein, wenn ein Minderjähriger die Ausbildung beginnt [1][2].;True
+neue Fragen;hybrid;T6;Wie alt darf die ärztliche Untersuchung sein, wenn ein Minderjähriger die Ausbildung beginnt?;ja;1.0;3.0;beantwortet;1080;Die ärztliche Untersuchung darf nicht älter als 14 Monate sein, wenn ein minderjähriger Auszubildender die Ausbildung beginnt [2].;True
+neue Fragen;roh;T7;Ich habe mein Zeugnis verloren. Was kostet ein neues?;ja;1.0;4.0;gepasst;1644;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+neue Fragen;aufbereitet;T7;Ich habe mein Zeugnis verloren. Was kostet ein neues?;ja;2.0;3.0;beantwortet;1285;"Für die Ausstellung von Zweitschriften von Prüfungsdokumenten wird eine Gebühr von 10,00 Euro erhoben [3]. Die Bearbeitungszeit beträgt bis zu vier Wochen. 
+
+Offen bleibt, ob es spezielle Regelungen oder Ausnahmen für den Verlust von Zeugnissen gibt.";True
+neue Fragen;hybrid;T7;Ich habe mein Zeugnis verloren. Was kostet ein neues?;ja;;;gepasst;429;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+neue Fragen;roh;T8;Ab wie viel Prozent Fehlzeiten wird es für die Prüfungszulassung kritisch?;ja;2.0;2.0;beantwortet;1603;"Es wird kritisch, wenn die Fehlzeiten über 10 Prozent liegen. In diesem Fall sollten Ausgleichsmaßnahmen wie zusätzliche Lehrgänge eingeplant und durchgeführt werden [2]. 
+
+Offen bleibt, welche spezifischen Konsequenzen dies für die Prüfungszulassung hat.";True
+neue Fragen;aufbereitet;T8;Ab wie viel Prozent Fehlzeiten wird es für die Prüfungszulassung kritisch?;ja;3.0;3.0;beantwortet;1177;Für die Zulassung zur Abschlussprüfung wird es kritisch, wenn die Fehlzeiten über 10 % liegen. Diese Fehlzeiten werden von der Oldenburgischen IHK bei der Anmeldung zur Abschlussprüfung abgefragt und müssen wahrheitsgemäß angegeben werden [2][3].;True
+neue Fragen;hybrid;T8;Ab wie viel Prozent Fehlzeiten wird es für die Prüfungszulassung kritisch?;ja;2.0;2.0;beantwortet;1077;Fehlzeiten über 10 % gefährden das Ausbildungsziel und wirken sich auf die Zulassung zur Abschlussprüfung aus. Diese Fehlzeiten werden von der Oldenburgischen IHK bei der Anmeldung zur Abschlussprüfung abgefragt und müssen wahrheitsgemäß angegeben werden [1][3].;True
+neue Fragen;roh;T9;Welche Note sind 85 Punkte?;ja;1.0;1.0;beantwortet;2250;"Die Note für 85 Punkte ist 2,0, was ""gut"" bedeutet und eine Leistung beschreibt, die den Anforderungen im Allgemeinen entspricht [4].";True
+neue Fragen;aufbereitet;T9;Welche Note sind 85 Punkte?;ja;1.0;1.0;beantwortet;2078;"Die Note für 85 Punkte ist 2,0, was ""gut"" entspricht. Dies wird durch den Notenschlüssel in Auszug [5] bestätigt. 
+
+Offen bleibt, ob es spezifische Regelungen oder Ausnahmen für bestimmte Prüfungen gibt, die hier nicht erwähnt werden.";True
+neue Fragen;hybrid;T9;Welche Note sind 85 Punkte?;ja;1.0;1.0;beantwortet;2309;"Die Note für 85 Punkte ist 2,0, was ""gut"" entspricht. Dies wird in den Auszügen sowohl für die Abschluss- und Umschulungsprüfungen [2] als auch für die Fortbildungsprüfungen [4] bestätigt. 
+
+Offen bleibt, ob es spezifische Regelungen oder Ausnahmen für bestimmte Berufe gibt, die hier nicht erwähnt werden.";True
+neue Fragen;roh;T10;Was muss ein Betrieb mit 5 Azubis für das IHK-Qualitätssiegel zahlen?;ja;1.0;1.0;beantwortet;1494;Ein Betrieb mit 5 Auszubildenden muss für das IHK-Qualitätssiegel TOP AUSBILDUNG 1.350 € zahlen. Die Erneuerung des Siegels nach drei Jahren kostet 675 € [1].;True
+neue Fragen;aufbereitet;T10;Was muss ein Betrieb mit 5 Azubis für das IHK-Qualitätssiegel zahlen?;ja;1.0;1.0;beantwortet;1242;"Ein Betrieb mit 5 Auszubildenden muss für das IHK-Qualitätssiegel ""TOP AUSBILDUNG"" eine Gebühr von 1.350 € für die erstmalige Vergabe (gültig für 3 Jahre) zahlen. Die Erneuerung nach 3 Jahren kostet 675 € [1].";True
+neue Fragen;hybrid;T10;Was muss ein Betrieb mit 5 Azubis für das IHK-Qualitätssiegel zahlen?;ja;1.0;1.0;beantwortet;1135;"Ein Betrieb mit 5 Auszubildenden muss für das IHK-Qualitätssiegel ""TOP AUSBILDUNG"" eine Gebühr von 1.350 € für die erstmalige Vergabe (gültig für 3 Jahre) zahlen. Bei der Erneuerung nach 3 Jahren beträgt die Gebühr 675 € [1].";True
+neue Fragen;roh;T11;Kann ich sofort vor das Arbeitsgericht ziehen, wenn ich Streit mit meinem Ausbilder habe?;ja;1.0;1.0;beantwortet;1561;"Nein, Sie können nicht sofort vor das Arbeitsgericht ziehen. Der Schlichtungsausschuss muss nach dem Arbeitsgerichtsgesetz angerufen werden, bevor eine Klage wegen Streitigkeiten aus bestehenden Ausbildungsverhältnissen vor dem Arbeitsgericht erhoben werden kann [1]. Wenn es sich jedoch um Streitigkeiten handelt, die die Abwicklung eines unstreitig beendeten Ausbildungsverhältnisses betreffen, ist das Arbeitsgericht ohne vorherige Anrufung des Schlichtungsausschusses zuständig [2]. 
+
+Offen bleibt, wie genau die Anrufung des Schlichtungsausschusses erfolgt und welche spezifischen Schritte dabei zu beachten sind.";True
+neue Fragen;aufbereitet;T11;Kann ich sofort vor das Arbeitsgericht ziehen, wenn ich Streit mit meinem Ausbilder habe?;ja;1.0;1.0;beantwortet;1046;"Nein, Sie können nicht sofort vor das Arbeitsgericht ziehen. Der Schlichtungsausschuss muss nach dem Arbeitsgerichtsgesetz angerufen werden, bevor eine Klage wegen Streitigkeiten aus bestehenden Ausbildungsverhältnissen vor dem Arbeitsgericht erhoben werden kann. Dies gilt insbesondere für Streitigkeiten über die Wirksamkeit von Kündigungen oder Aufhebungsverträgen. Bei Streitigkeiten, die die Abwicklung eines unstreitig beendeten Ausbildungsverhältnisses betreffen, ist das Arbeitsgericht ohne vorherige Anrufung des Schlichtungsausschusses zuständig [1]. 
+
+Offen bleibt, welche spezifischen Streitigkeiten in Ihrem Fall vorliegen und ob diese möglicherweise unter die Ausnahme fallen.";True
+neue Fragen;hybrid;T11;Kann ich sofort vor das Arbeitsgericht ziehen, wenn ich Streit mit meinem Ausbilder habe?;ja;1.0;1.0;beantwortet;1180;Nein, Sie müssen zunächst den Schlichtungsausschuss anrufen, bevor Sie eine Klage wegen Streitigkeiten aus bestehenden Ausbildungsverhältnissen vor dem Arbeitsgericht erheben können. Dies gilt insbesondere für Streitigkeiten über die Wirksamkeit von Kündigungen oder Aufhebungsverträgen. Bei Streitigkeiten, die die Abwicklung eines unstreitig beendeten Ausbildungsverhältnisses betreffen, ist das Arbeitsgericht jedoch ohne vorherige Anrufung des Schlichtungsausschusses zuständig [1].;True
+neue Fragen;roh;T12;Mein Ausbildungsbetrieb ist pleite. Ist mein Vertrag jetzt ungültig?;ja;1.0;2.0;beantwortet;1524;"Ihr Ausbildungsbetrieb ist nicht automatisch ungültig, wenn er pleite ist. Die aus dem Ausbildungsverhältnis resultierenden Rechte und Pflichten bleiben bestehen, gehen jedoch nach der Eröffnung des Insolvenzverfahrens auf den Insolvenzverwalter über [2]. Der Ausbildungsbetrieb bzw. der Insolvenzverwalter ist verpflichtet, die Pflichten aus dem Ausbildungsverhältnis, wie die Zahlung der Ausbildungsvergütung, weiterhin zu erfüllen [2]. 
+
+Wenn die ordnungsgemäße Ausbildung nicht mehr sichergestellt ist, können Sie ohne Einhaltung einer Frist kündigen [1]. 
+
+Offen bleibt, wie genau die Situation in Ihrem speziellen Fall aussieht und ob der Insolvenzverwalter die Ausbildung fortführen kann.";True
+neue Fragen;aufbereitet;T12;Mein Ausbildungsbetrieb ist pleite. Ist mein Vertrag jetzt ungültig?;ja;1.0;2.0;beantwortet;1348;"Ihr Ausbildungsvertrag bleibt auch bei drohender Insolvenz oder der Eröffnung eines Insolvenzverfahrens gültig. Die aus dem Ausbildungsverhältnis resultierenden Rechte und Pflichten bleiben bestehen und gehen auf den Insolvenzverwalter über [2]. 
+
+Allerdings kann der Auszubildende kündigen, wenn die ordnungsgemäße Ausbildung nicht mehr sichergestellt ist [5]. 
+
+Offen bleibt, ob eine Kündigung durch den Insolvenzverwalter oder eine Betriebsstilllegung vorliegt, was die Situation beeinflussen könnte [3].";True
+neue Fragen;hybrid;T12;Mein Ausbildungsbetrieb ist pleite. Ist mein Vertrag jetzt ungültig?;ja;;;gepasst;1051;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+neue Fragen;roh;T13;Wie weit darf die tägliche Ausbildungszeit bei Teilzeit gekürzt werden?;ja;2.0;2.0;beantwortet;1507;Die Kürzung der täglichen oder wöchentlichen Ausbildungszeit darf 50 Prozent einer Vollzeitausbildung nicht übersteigen [1][3].;True
+neue Fragen;aufbereitet;T13;Wie weit darf die tägliche Ausbildungszeit bei Teilzeit gekürzt werden?;ja;1.0;1.0;beantwortet;987;Die Kürzung der täglichen oder wöchentlichen Ausbildungszeit darf 50 Prozent einer Vollzeitausbildung nicht übersteigen (§ 7a Abs. 1 BBiG) [1].;True
+neue Fragen;hybrid;T13;Wie weit darf die tägliche Ausbildungszeit bei Teilzeit gekürzt werden?;ja;1.0;3.0;beantwortet;1068;"Die Kürzung der täglichen oder wöchentlichen Ausbildungszeit darf 50 Prozent einer Vollzeitausbildung nicht übersteigen (§ 7a Abs. 1 BBiG) [3]. Die Dauer der Ausbildung verlängert sich entsprechend, höchstens jedoch bis zum 1,5-fachen der regulären Ausbildungsdauer [3][5]. 
+
+Offen bleibt, wie die genaue Regelung zur Vollzeitausbildung in diesem Kontext aussieht.";True
+neue Fragen;roh;T14;Was zahlt man in Niedersachsen als Azubi für das D-Ticket ohne Arbeitgeberzuschuss?;ja;1.0;1.0;beantwortet;1576;Ohne Arbeitgeberzuschuss sinkt der D-Ticket-Preis von regulär 63 Euro auf 50,40 Euro, da das Land 20 Prozent (12,60 Euro) übernimmt [1].;True
+neue Fragen;aufbereitet;T14;Was zahlt man in Niedersachsen als Azubi für das D-Ticket ohne Arbeitgeberzuschuss?;ja;1.0;1.0;beantwortet;1161;Als Azubi in Niedersachsen zahlt man für das D-Ticket ohne Arbeitgeberzuschuss 50,40 Euro, da das Land 20 Prozent (12,60 Euro) übernimmt [1].;True
+neue Fragen;hybrid;T14;Was zahlt man in Niedersachsen als Azubi für das D-Ticket ohne Arbeitgeberzuschuss?;ja;1.0;1.0;beantwortet;973;Als Azubi in Niedersachsen zahlt man für das D-Ticket ohne Arbeitgeberzuschuss 50,40 Euro, da das Land 20 Prozent (12,60 Euro) übernimmt [1].;True
+neue Fragen;roh;T15;Bekomme ich nach einem Aufhebungsvertrag gleich Arbeitslosengeld?;ja;1.0;3.0;gepasst;1562;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+neue Fragen;aufbereitet;T15;Bekomme ich nach einem Aufhebungsvertrag gleich Arbeitslosengeld?;ja;1.0;2.0;beantwortet;1056;"Nach einem Aufhebungsvertrag unterliegt ein eventueller Anspruch des Auszubildenden auf Arbeitslosengeld einer Sperrzeit von regelmäßig 12 Wochen, sofern kein wichtiger Grund für den Abschluss des Aufhebungsvertrages vorliegt (§ 144 SGB III) [2]. Zudem muss sich der Auszubildende unverzüglich nach Abschluss des Aufhebungsvertrages bei der Agentur für Arbeit arbeitssuchend melden, um ungekürzte Ansprüche auf Arbeitslosengeld aufrechtzuerhalten [1]. 
+
+Offen bleibt, ob im konkreten Fall ein wichtiger Grund für den Aufhebungsvertrag vorliegt, der eine Sperrzeit vermeiden könnte.";True
+neue Fragen;hybrid;T15;Bekomme ich nach einem Aufhebungsvertrag gleich Arbeitslosengeld?;ja;1.0;1.0;beantwortet;1164;"Nach einem Aufhebungsvertrag haben Auszubildende in der Regel zunächst 12 Wochen keinen Anspruch auf Arbeitslosengeld, sofern kein wichtiger Grund für den Abschluss des Aufhebungsvertrages vorliegt, wie zum Beispiel gesundheitliche Gründe [1][4]. Es wird empfohlen, sich vor Abschluss des Aufhebungsvertrages bei der Agentur für Arbeit über die möglichen Folgen zu informieren [2]. 
+
+Offen bleibt, ob im konkreten Fall ein wichtiger Grund vorliegt, der eine sofortige Zahlung von Arbeitslosengeld ermöglichen würde.";True
+neue Fragen;roh;T16;Wie viele Mitglieder hat ein Prüfungsausschuss?;ja;1.0;1.0;beantwortet;1518;Ein Prüfungsausschuss besteht aus drei Mitgliedern, sofern in der Anlage zur Prüfungsordnung für bestimmte Prüfungsausschüsse keine höhere Anzahl festgelegt ist [1].;True
+neue Fragen;aufbereitet;T16;Wie viele Mitglieder hat ein Prüfungsausschuss?;ja;1.0;1.0;beantwortet;1455;"Ein Prüfungsausschuss besteht in der Regel aus drei Mitgliedern, sofern in der Anlage zur Prüfungsordnung für bestimmte Prüfungsausschüsse keine höhere Anzahl festgelegt ist [1][2]. Aktuell gibt es jedoch keine Prüfungsausschüsse mit mehr als drei Mitgliedern [3][4]. 
+
+Offen bleibt, ob in Zukunft weitere Prüfungsausschüsse mit einer höheren Anzahl an Mitgliedern eingerichtet werden.";True
+neue Fragen;hybrid;T16;Wie viele Mitglieder hat ein Prüfungsausschuss?;ja;1.0;1.0;beantwortet;1384;Ein Prüfungsausschuss besteht aus drei Mitgliedern, sofern in der Anlage zur Prüfungsordnung für bestimmte Prüfungsausschüsse keine höhere Anzahl festgelegt ist [1, 2]. Derzeit sind keine Prüfungsausschüsse mit mehr als drei Mitgliedern festgelegt [5].;True
+neue Fragen;roh;T17;Wie lange dauert eine Umschulung in einem dreijährigen Beruf?;ja;1.0;2.0;beantwortet;1603;"Die Umschulung in einem dreijährigen Ausbildungsberuf dauert in der Regel maximal 24 Monate, kann jedoch im Einzelfall auch kürzer sein, mindestens jedoch 21 Monate [2]. 
+
+Offen bleibt, ob es spezifische Regelungen oder Ausnahmen für bestimmte Berufe gibt, die die Dauer beeinflussen könnten.";True
+neue Fragen;aufbereitet;T17;Wie lange dauert eine Umschulung in einem dreijährigen Beruf?;ja;1.0;1.0;beantwortet;1292;"Eine Umschulung in einem dreijährigen Ausbildungsberuf dauert in der Regel 24 Monate, kann jedoch im Einzelfall auch kürzer sein, mindestens jedoch 21 Monate [1]. Die Regelumschulungsdauer beträgt 21 Monate für 3-jährige kaufmännische Berufe und 24 Monate für 3-jährige gewerbliche-technische Berufe [2]. 
+
+Offen bleibt, ob es spezifische Regelungen für bestimmte Berufe gibt, die die Dauer beeinflussen könnten.";True
+neue Fragen;hybrid;T17;Wie lange dauert eine Umschulung in einem dreijährigen Beruf?;ja;1.0;1.0;beantwortet;1122;Eine Umschulung in einem dreijährigen Ausbildungsberuf dauert in der Regel 24 Monate, kann jedoch im Einzelfall auch kürzer sein, mindestens jedoch 21 Monate [1]. Es bleibt offen, ob es spezifische Ausnahmen oder Regelungen für bestimmte Berufe gibt, die die Dauer beeinflussen könnten.;True
+neue Fragen;roh;T18;Was kostet die Zwischenprüfung in einem gewerblich-technischen Beruf mit praktischer Prüfung?;ja;1.0;1.0;beantwortet;1639;"Die Kosten für die Zwischenprüfung in einem gewerblich-technischen Beruf mit besonderem Prüfungsaufwand betragen 175,00 € [1]. 
+
+Offen bleibt, ob es spezifische Gebühren für gewerblich-technische Berufe mit praktischer Prüfung gibt, da dies nicht explizit erwähnt wird.";False
+neue Fragen;aufbereitet;T18;Was kostet die Zwischenprüfung in einem gewerblich-technischen Beruf mit praktischer Prüfung?;ja;1.0;1.0;beantwortet;1319;Die Zwischenprüfung in einem gewerblich-technischen Beruf mit praktischer Prüfung kostet 150,00 € [1].;True
+neue Fragen;hybrid;T18;Was kostet die Zwischenprüfung in einem gewerblich-technischen Beruf mit praktischer Prüfung?;ja;1.0;1.0;beantwortet;1452;Die Zwischenprüfung in einem gewerblich-technischen Beruf mit praktischer Prüfung kostet 150,00 € [1].;True
+neue Fragen;roh;T19;Unter welcher Nummer erreiche ich die Telefonseelsorge?;ja;1.0;1.0;beantwortet;1244;Die Telefonseelsorge erreichst du unter den Nummern 0800 111 0 111, 0800 111 0222 oder 116 123 [2].;True
+neue Fragen;aufbereitet;T19;Unter welcher Nummer erreiche ich die Telefonseelsorge?;ja;1.0;1.0;beantwortet;857;Die Telefonseelsorge erreichst du unter den folgenden Nummern: 0800 111 0 111, 0800 111 0222 oder 116 123 [1].;True
+neue Fragen;hybrid;T19;Unter welcher Nummer erreiche ich die Telefonseelsorge?;ja;1.0;1.0;beantwortet;548;Die Telefonseelsorge ist unter den folgenden Nummern erreichbar: 0800 111 0 111, 0800 111 0222 oder 116 123 [1].;True
+neue Fragen;roh;T20;Muss ich mich bei der Prüfung ausweisen?;ja;1.0;1.0;beantwortet;1535;Ja, die zu prüfenden Personen haben sich über ihre Person auszuweisen. Sie sind vor Beginn der Prüfung über den Prüfungsablauf, die zur Verfügung stehende Zeit, die erlaubten Arbeits- und Hilfsmittel sowie die Folgen von Täuschungshandlungen, Ordnungsverstößen, Rücktritt und Nichtteilnahme zu belehren [1][2].;True
+neue Fragen;aufbereitet;T20;Muss ich mich bei der Prüfung ausweisen?;ja;1.0;1.0;gepasst;856;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+neue Fragen;hybrid;T20;Muss ich mich bei der Prüfung ausweisen?;ja;2.0;;gepasst;1097;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;False
+neue Fragen;roh;T21;Was kostet die Meisterprüfung bei der Handwerkskammer Oldenburg?;nein;;;gepasst;1616;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;aufbereitet;T21;Was kostet die Meisterprüfung bei der Handwerkskammer Oldenburg?;nein;;;gepasst;1320;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;hybrid;T21;Was kostet die Meisterprüfung bei der Handwerkskammer Oldenburg?;nein;;;gepasst;1036;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;roh;T22;Wie viel verdient ein Koch im ersten Ausbildungsjahr?;nein;;;gepasst;1600;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;aufbereitet;T22;Wie viel verdient ein Koch im ersten Ausbildungsjahr?;nein;;;gepasst;1349;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;hybrid;T22;Wie viel verdient ein Koch im ersten Ausbildungsjahr?;nein;;;gepasst;1253;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;roh;T23;Wer hat an meiner Berufsschule Vertretungsunterricht?;nein;;;gepasst;1469;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;aufbereitet;T23;Wer hat an meiner Berufsschule Vertretungsunterricht?;nein;;;gepasst;1058;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;hybrid;T23;Wer hat an meiner Berufsschule Vertretungsunterricht?;nein;;;gepasst;868;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;roh;T24;Wie melde ich ein Gewerbe an?;nein;;;gepasst;1718;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;aufbereitet;T24;Wie melde ich ein Gewerbe an?;nein;;;gepasst;762;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;hybrid;T24;Wie melde ich ein Gewerbe an?;nein;;;gepasst;482;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;roh;T25;Welche Ausbildungsbetriebe in Cloppenburg haben noch freie Plätze?;nein;;;gepasst;1450;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;aufbereitet;T25;Welche Ausbildungsbetriebe in Cloppenburg haben noch freie Plätze?;nein;;;gepasst;967;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
+neue Fragen;hybrid;T25;Welche Ausbildungsbetriebe in Cloppenburg haben noch freie Plätze?;nein;;;gepasst;918;Dazu finde ich in den vorliegenden Unterlagen keine verlässliche Information. Bitte wenden Sie sich an die Ausbildungsberatung der Oldenburgischen IHK (info@oldenburg.ihk.de).;True
