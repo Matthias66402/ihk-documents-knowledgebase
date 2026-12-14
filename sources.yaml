@@ -1,0 +1,185 @@
+# Textquellen: Oldenburgische IHK, Themenfeld Ausbildung. Auswahl vom 14.12.2026.
+# Grundlage: data/candidates.csv (python discover.py), danach von Hand geprüft.
+# robots.txt von ihk.de erlaubt diese Adressen (gesperrt u. a.: ?print, shortUrl=, /system/).
+#
+# Bewusst NICHT aufgenommen:
+#  - Profile einzelner Berufe und Vergütungstabellen einzelner Branchen: sprengen den Umfang, ggf. spätere Ausbaustufe
+#  - Fachkräfteberatung, Fachwirt-/Meisterprüfungen, Lehrgänge, Weiterbildungsstipendium: anderes Thema
+#  - Sammelseite "toclist-3320652": wiederholt die Einzelseiten
+#  - Übersichtsseiten ohne eigenen Inhalt (Berufe A-Z, Ausbildung A-Z, Prüfungen, Ausbildungsberatung, Berufsorientierung)
+#  - Seiten, die nur ein Online-Formular enthalten (6060746, 6202966)
+#  - Ansprechpartner Berufsbildung (5860494): nur Namen und Durchwahlen einzelner Personen
+#  - leere Berichtsheft-Vordrucke (6736994, 6736998, 6737000, 6737002)
+#  - faq-list-5717684: Inhalt wird per JavaScript nachgeladen, HTML ist leer
+#  - Prüfungsordnung als PDF (3278500): Link ist tot (404), aktuelle Fassung liegt als HTML vor
+#  - Dokumente anderer IHKs: dort gelten andere Regeln und Gebühren
+
+organisation: "Oldenburgische Industrie- und Handelskammer"
+
+sources:
+  - name: ratgeber
+    description: "Ratgeberseiten für Betriebe und Auszubildende (HTML)"
+    urls:
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/ausbildungsbetrieb-werden--5391754  # Ausbildungsbetrieb werden!
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/pruefungsunfaehigkeit-7254392  # Prüfungsunfähigkeit
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/zumutbare-taetigkeiten-7127998  # Zulässige und unzulässige Tätigkeiten
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/deutschlandticket-azubi-6825534  # Deutschlandticket Azubi
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/psychische-belastungen-6824660  # Psychische Belastungen
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/ki-pruefungen-6785896  # Künstliche Intelligenz (KI) - Hinweis zum Einsatz von KI in Aus- und Fortbildungsprüfungen
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/anmeldeschluss-antragsfristen-6725960  # Anmeldeschlüsse und Antragsfristen
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/pruefungen/pruefungsanmeldung-online-6559446  # Prüfungsanmeldung-Online
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/mobiles-ausbilden-6309444  # Mobiles Ausbilden und Lernen
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/ersatzpruefungszeugnis-zweitschrift-6031766  # Zweitschrift und Ausbildungszeitbescheinigung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/pruefungen-5834164  # Prüfungen
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/nachteilsausgleich-5770132  # Nachteilsausgleich für Prüfungen
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/serviceportal-bildung-5235638  # Digitales Berichtsheft
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/elternzeit-5178322  # Elternzeit
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/freistellung-5170544  # Freistellung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/finanzielle-unterstuetzung-4793744  # Finanzielle Unterstützung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/ihk-notenschluessel-5024096  # Notenschlüssel IHK
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/minusstunden-4914020  # Minusstunden
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/pflichten-im-ausbildungsverhaeltnis-4792862  # Pflichten im Ausbildungsverhältnis
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/schwangerschaft-4794512  # Schwangerschaft
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/pruefungsvorbereitung-4759030  # Prüfungsvorbereitung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/umsetzungshilfen-fuer-die-ausbildungspraxis-4921708  # Umsetzungshilfen für die Ausbildungspraxis
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/leitfaden-fuer-ausbildende-fachkraefte-4982688  # Leitfaden für ausbildende Fachkräfte
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/abkuerzung-der-ausbildungszeit-3346862  # Verkürzung der Ausbildungsdauer
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/abmahnung-von-auszubildenden-3346912  # Abmahnung von Auszubildenden
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/abschlusspruefung-3349944  # Abschlussprüfung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/aertzliche-untersuchung-3344714  # Ärztliche Untersuchung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/assistierte-ausbildung-3407626  # Assistierte Ausbildung - flex (AsA-flex)
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/ausbildung-im-ausland-3350712  # Ausbildung im Ausland
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/ausbildung-plus-3350800  # Ausbildung.Plus
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/digitale-lernangebote-4750218  # Digitale Lernangebote
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-auszubildende/vera-3396796  # VerAplus – Hilfe für Azubis in Schule und Betrieb
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/ausbildungsberatung-3344638  # Ausbildungsberatung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/verbundausbildung-4520290  # Verbundausbildung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/ausbildungsende-3347758  # Ausbildungsende
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/ausbildungsvertrag-inhalt-und-erlaeuterungen-3344662  # Ausbildungsvertrag
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/ausbildungsnachweise-richtlinien-und-dateien-3344600  # Ausbildungsnachweis / Berichtsheft
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/teilqualifikation-tq--4086678  # Mit Teilqualifikation zum Berufsabschluss
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/arbeitszeit-und-pausen-3346712  # Arbeitszeit und Pausen
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/berufsschulen-und-ferientermine-3331786  # Berufsschule
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/deutscher-qualifikationsrahmen-3382168  # Deutscher Qualifikationsrahmen
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/dsgvo-datenaustausch-schule-betrieb-4208516  # DSGVO – Datenaustausch zwischen BBS und Betrieb
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/duales-studium-3350062  # Duales Studium
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/externenpruefung-3353048  # Externenprüfung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/gruppenumschulung-3344240  # Gruppenumschulung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/insolvenz-des-ausbildungsbetriebes-3346838  # Insolvenz in der Ausbildung (Hinweise und Förderung)
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/jugend-und-auszubildendenvertretung-3349964  # Jugend- und Auszubildendenvertretung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/kuendigung-von-auszubildenden-3346924  # Kündigung des Ausbildungsverhältnisses
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/kurzarbeit-bei-auszubildenden-3346832  # Kurzarbeit bei Auszubildenden
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/berufsbildungsgesetz-4671834  # Berufsbildungsgesetz
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/pao-3315192  # Prüfungsantrag und -dokumentation online
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/probezeit-3344722  # Probezeit
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/pruefungsausschuss-3350292  # Prüfungsausschuss
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/pruefungsrecht-3349642  # Prüferportal und Prüfungsrecht
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/pruefungsstatistik-3350522  # Prüfungsstatistik: Vergleichen Sie Ihr Ergebnis!
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/pruefungstermine-3348052  # Prüfungstermine
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/sachbezugswerte-3332762  # Sachbezugswerte
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/schlichtungsstelle-3186404  # Schlichtungsstelle
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/tarifvertraege-3332794  # Tarifverträge
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/teilzeitausbildung-3331912  # Teilzeitausbildung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/ueberstunden-bei-azubis-3772556  # Überstunden bei Azubis
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/umschulung-4152050  # Hinweise zu Umschulungen
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/urlaubsanspruch-3332662  # Urlaub von Auszubildenden
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/vorzeitige-zulassung-3346884  # Vorzeitige Zulassung zur Abschlussprüfung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/verlaengerung-der-ausbildungszeit-3347828  # Verlängerung der Ausbildungsdauer
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/zulassung-zur-abschlusspruefung-3353138  # Zulassung zur Abschlussprüfung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/zwischenpruefung-3353556  # Zwischenprüfung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/verguetung-von-a-z  # Ausbildungsvergütung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/ausbildungsplan-4792956  # Ausbildungsplan
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/tipps-zur-ausbildung/bae-3344540  # Außerbetriebliche Berufsausbildung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/berufsorientierung/berufswahlinfo-3183948  # Welcher Beruf passt zu mir?
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-auszubildende/der-erste-ausbildungstag-3352758  # Gut vorbereitet in die Ausbildung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/berufsorientierung/praktikumswoche-5163478  # Praktikumswoche
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/berufsorientierung/ihk-ausbildungsbotschafter-4627302  # IHK-Ausbildungsbotschafter
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/top-ausbildung-4081026  # IHK-Qualitätssiegel für Ausbildungsbetriebe
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/berufsorientierung/bewerbung2-3183756  # Bewerbungstipps
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildungsvertraege-und-formulare-3344368  # IHK-Online-Services, Anträge & Formulare
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/berufsorientierung/einstiegsqualifizierung2-3347006  # Einstiegsqualifizierung (EQ)
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/informationen-fuer-ausbildungsbetriebe/ergaenzungsvereinbarungen-3346184  # Ergänzungsvereinbarungen zum Ausbildungsvertrag
+
+  - name: rechtstexte
+    description: "Prüfungsordnungen (HTML), Verfahrensordnung und Richtlinie (PDF)"
+    urls:
+      - https://www.ihk.de/oldenburg/service/ueber-uns/ihk-rechtsgrundlagen/pruefungsordnung-abschluss-umschulungspruefungen-6421082  # Prüfungsordnung für die Durchführung von Abschluss- und Umschulungsprüfungen
+      - https://www.ihk.de/oldenburg/service/ueber-uns/ihk-rechtsgrundlagen/pruefungsordnung-fortbildungspruefungen-6421086  # Prüfungsordnung für die Durchführung von Fortbildungsprüfungen
+      - https://www.ihk.de/blueprint/servlet/resource/blob/4276706/e9ecdf2fff8c06647f453c18bf8c2add/richtlinie-gruppenumschulung-data.pdf  # Richtlinie Gruppenumschulung
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3186440/a139fef3f92f012daa9cff1178ebcc51/verfahrensordnung-schlichtungen-data.pdf  # Verfahrensordnung Schlichtungen
+
+  - name: gebuehren
+    description: "Gebührenordnung und Gebührentarif (PDF)"
+    urls:
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3284514/971d2114b78f55050aea5254b18c7937/gebuehrenordnung-und-gebuehrentarif-20-11-2018--data.pdf  # Gebührenordnung mit Gebührentarif, Fassung 15.09.2026 (Dateiname nennt veraltet 2018)
+
+  - name: anleitungen_faq
+    description: "FAQ und Anleitungen (PDF)"
+    urls:
+      - https://www.ihk.de/blueprint/servlet/resource/blob/6967630/2e4ad1a727b411b0336ec3c598be3026/uebersicht-hilfs-und-unterstuetzungsangebote-data.pdf  # Anlauf- und Kontaktstellen
+      - https://www.ihk.de/blueprint/servlet/resource/blob/6553364/e7b892317046d9228ef0635eb438eeb8/anleitung-pao-ausbildungsbetriebe-data.pdf  # Anleitung Prüfungsanmeldung Ausbildungsbetriebe
+      - https://www.ihk.de/blueprint/servlet/resource/blob/6553370/0d8378fae66e2d9bcdc813444c2d0e21/anleitung-pao-azubis-data.pdf  # Anleitung Prüfungsanmeldung Azubis
+      - https://www.ihk.de/blueprint/servlet/resource/blob/6160902/ac82480643b2e021ad85fab7f13077e7/kurzanleitung-vertragserstellung-ihk-online-portal-data.pdf  # Kurzanleitung
+      - https://www.ihk.de/blueprint/servlet/resource/blob/6553378/4c6cb263341732fe50a08ff6d45d0f7a/faq-pruefungsanmeldung-data.pdf  # FAQ Prüfungsanmeldung; auf der Website nicht verlinkt, über Websuche gefunden
+
+  - name: formulare
+    description: "Anträge, Vertragsmuster, Ergänzungsvereinbarungen (PDF)"
+    urls:
+      - https://www.ihk.de/blueprint/servlet/resource/blob/6949654/3e96cf9c47bcd29d241c923906851e22/erklaerung-eigenstaendig-und-ki-nutzung-ap-data.pdf  # Eigenständigkeitserklärung in Ausbildungsprüfungen
+      - https://www.ihk.de/blueprint/servlet/resource/blob/6949660/c0853dd9cc8df5e00acc3c314e75123d/erklaerung-eigenstaendig-und-ki-nutzung-fp-data.pdf  # Eigenständigkeitserklärung in Fortbildungsprüfungen
+      - https://www.ihk.de/blueprint/servlet/resource/blob/5770350/e6e85d3404de65b19a8524f16b1bc6a3/antrag-nachteilsausgleich-data.pdf  # Antrag
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3275422/c52292064d58b354cd57c3ad8329457e/ed-aenderungsvertrag-26-01-12-data.pdf  # Änderungsvertrag zum Berufsausbildungsvertrag
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3275638/169333fef02a8269c35b7c259d3f7efa/auslandsaufenthalt-zusatzvereinbarung-data.pdf  # Auslandsaufenthalt Zusatzvereinbarung
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3276546/cc44b25145e9c6cd20269d2b36cd2b95/verbundvertrag-data.pdf  # hier
+      - https://www.ihk.de/blueprint/servlet/resource/blob/5120782/ba22e25460dea071cc106e1336bf982c/antrag-externen-zulassung-duale-studenten-data.pdf  # Antrag auf Erfassung zur Abschlussprüfung im Rahmen eines dualen Studiums
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3190784/0c8959401ad6b24525ff37d30bbadfff/aufhebungsvertrag-data.pdf  # Aufhebungsvertrages
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3186432/2475eebadcb9100502b866ce882323e7/antrag-schlichtungen-data.pdf  # Antrag
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3474866/40b050dc01db5a78e4a7e51ff1558dd8/antrag-vorzeitige-ap-zulassung-data.pdf  # Antrag
+      - https://www.ihk.de/blueprint/servlet/resource/blob/4098438/a06e2f27a4731b0ec4a3475b078f5a87/selbsteinschaetzung-data.pdf  # Selbsteinschätzung
+      - https://www.ihk.de/blueprint/servlet/resource/blob/6812136/e04b206d8eeed99607b65917cf2a17ea/uebernahmeerklaerung-betriebsuebergang-azubis-data.pdf  # Übernahmeerklärung Betriebsübergang Azubis
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3275432/2366bc1cc855d5bc058735977bf50412/ed-ergaenzungsvereinbarung-buchhandel-data.pdf  # Buchhändler/-in Ergänzungsvereinbarung Wahlqualifikation
+      - https://www.ihk.de/blueprint/servlet/resource/blob/5137082/60efd6d359185974d778abef77f8bce7/ergaenzungsvereinbarung-kaufleute-fuer-bueromanagement-data.pdf  # Kaufmann/-frau für Büromanagement Ergänzungsvereinbarung Wahlqualifikation
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3705682/6ac0b7c0d9e66bad97c25f4004cfc1e4/ergaenzungsvereinbarung-kaufmann-im-einzelhandel-ab-01-08-2017-1--data.pdf  # Kaufmann/-frau im Einzelhandel Ergänzungsvereinbarung Wahlqualifikation
+      - https://www.ihk.de/blueprint/servlet/resource/blob/5526142/e9b11ce7bdced3fd63f0c53b66b4157c/ergaenzungsvereinbarung-kaufl-fuer-versicher-u-finanzanlagen-data.pdf  # Kaufmann/-frau Versicherungen Finanzanlagen Ergänzungsvereinbarung Wahlqualifikation
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3275436/533b21cf9aa43b6de2ccd4503bac6df7/ed-ergaenzungsvereinbarung-immobilienkaufmann-data.pdf  # Immobilienkaufmann/-frau Ergänzungsvereinbarung Wahlqualifikation
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3275444/bba92a5349c6e239c2517e70684a70d4/ed-ergaenzungsvereinbarung-kosmetikerin-data.pdf  # Kosmetiker/-in Ergänzungsvereinbarung Wahlqualifikation
+      - https://www.ihk.de/blueprint/servlet/resource/blob/5482028/298988ad14f47c2a9ec6ee472c22ebc8/ergaenzungsvereinbarung-mediengestalter-bild-ton-data.pdf  # Mediengestalter/in Bild Ton Ergänzungsvereinbarung Wahlqualifikation
+      - https://www.ihk.de/blueprint/servlet/resource/blob/6817118/27d68f60620b6ea5188fb1c6bf8f02b5/ergaenzungsvereinbarung-mediengestalter-digital-print-data.pdf  # Mediengestalter/-in Digital Print Ergänzungsvereinbarung Wahlqualifikation
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3275456/a9896284918e6fb4cdb8a4b819e10fa5/ed-ergaenzungsvereinbarung-musikfachhaendler-data.pdf  # Musikfachhändler/-in Ergänzungsvereinbarung Wahlqualifikation
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3190718/8353a3bcd2337a7df4d8533514ac879b/2014-1-31-ergnzungsvereinbarung-tourismuskaufmann-data.pdf  # Tourismuskaufmann/-frau Ergänzungsvereinbarung Wahlqualifikation
+      - https://www.ihk.de/blueprint/servlet/resource/blob/3705692/da60915a9a8abc9a9b262a0598842e6a/ergaenzungsvereinbarung-verkaeufer-ab-01-08-2016-data.pdf  # Verkäufer/-in Ergänzungsvereinbarung Wahlqualifikation
+
+  - name: aevo
+    description: "Ausbildereignung (HTML)"
+    urls:
+      - https://www.ihk.de/oldenburg/weiterbildung/fortbildungspruefungen/pruefungen-von-a-z/ausbildereignungspruefung-zusammenfassung-3310274  # Ausbilder-Eignungsprüfung
+      - https://www.ihk.de/oldenburg/weiterbildung/welche-weiterbildung-wofuer-/seminare-und-lehrgaenge-fuer-ausbilder/vorbereitung-auf-die-ausbildereignungspruefung-3183932  # Vorbereitung auf die Ausbildereignungsprüfung
+      - https://www.ihk.de/oldenburg/geschaeftsfelder/ausbildungweiterbildung/ausbildung/eintragung-ausbilder-5792368  # Eintragung als Ausbilder
+
+# Verständliche Titel für PDFs (Nummer -> Titel), weil die Titel in den Dateien fehlen oder nichts aussagen.
+titel:
+  "3186440": "Verfahrensordnung für Schlichtungen bei Ausbildungsstreitigkeiten"
+  "4276706": "Richtlinie für trägergestützte Umschulungen (Gruppenumschulung)"
+  "3284514": "Gebührenordnung und Gebührentarif der Oldenburgischen IHK"
+  "6967630": "Unterstützung und Hilfsangebote für Auszubildende und Betriebe"
+  "6553364": "Anleitung Prüfungsanmeldung Online für Ausbildungsbetriebe"
+  "6553370": "Anleitung Prüfungsanmeldung Online für Auszubildende"
+  "6160902": "Kurzanleitung Vertragserstellung im IHK-Online-Portal"
+  "6553378": "FAQ Prüfungsanmeldung Online"
+  "6949654": "Eigenständigkeitserklärung und KI-Nutzung in Ausbildungsprüfungen"
+  "6949660": "Eigenständigkeitserklärung und KI-Nutzung in Fortbildungsprüfungen"
+  "3275638": "Zusatzvereinbarung Auslandsaufenthalt"
+  "3186432": "Antrag auf Verhandlung vor dem Schlichtungsausschuss"
+  "4098438": "Selbsteinschätzung zum IHK-Qualitätssiegel für Ausbildungsbetriebe"
+  "6812136": "Zusatzvereinbarung Betriebsübergang oder Umfirmierung"
+  "3275432": "Ergänzungsvereinbarung Wahlqualifikation Buchhändler/-in"
+  "5137082": "Ergänzungsvereinbarung Wahlqualifikation Kaufleute für Büromanagement"
+  "3705682": "Ergänzungsvereinbarung Wahlqualifikation Kaufleute im Einzelhandel"
+  "5526142": "Ergänzungsvereinbarung Wahlqualifikation Kaufleute für Versicherungen und Finanzanlagen"
+  "3275436": "Ergänzungsvereinbarung Wahlqualifikation Immobilienkaufleute"
+  "3275444": "Ergänzungsvereinbarung Wahlqualifikation Kosmetiker/-in"
+  "5482028": "Ergänzungsvereinbarung Wahlqualifikation Mediengestalter/-in Bild und Ton"
+  "6817118": "Ergänzungsvereinbarung Wahlqualifikation Mediengestalter/-in Digital und Print"
+  "3275456": "Ergänzungsvereinbarung Wahlqualifikation Musikfachhändler/-in"
+  "3190718": "Ergänzungsvereinbarung Wahlqualifikation Tourismuskaufleute"
+  "3705692": "Ergänzungsvereinbarung Wahlqualifikation Verkäufer/-in"

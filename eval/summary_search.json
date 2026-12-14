@@ -1,0 +1,48 @@
+{
+  "erste Fragen": {
+    "roh": {
+      "beantwortbar": 20,
+      "nicht_beantwortbar": 5,
+      "quelle_top5": 20,
+      "stelle_top5": 19,
+      "stelle_platz1": 15
+    },
+    "aufbereitet": {
+      "beantwortbar": 20,
+      "nicht_beantwortbar": 5,
+      "quelle_top5": 20,
+      "stelle_top5": 19,
+      "stelle_platz1": 13
+    },
+    "hybrid": {
+      "beantwortbar": 20,
+      "nicht_beantwortbar": 5,
+      "quelle_top5": 19,
+      "stelle_top5": 18,
+      "stelle_platz1": 14
+    }
+  },
+  "neue Fragen": {
+    "roh": {
+      "beantwortbar": 20,
+      "nicht_beantwortbar": 5,
+      "quelle_top5": 20,
+      "stelle_top5": 19,
+      "stelle_platz1": 12
+    },
+    "aufbereitet": {
+      "beantwortbar": 20,
+      "nicht_beantwortbar": 5,
+      "quelle_top5": 20,
+      "stelle_top5": 20,
+      "stelle_platz1": 15
+    },
+    "hybrid": {
+      "beantwortbar": 20,
+      "nicht_beantwortbar": 5,
+      "quelle_top5": 18,
+      "stelle_top5": 15,
+      "stelle_platz1": 11
+    }
+  }
+}

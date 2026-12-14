@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+pymupdf
+chromadb
+openai
+pandas
+pyyaml
+python-dotenv
+pytest

@@ -1,0 +1,26 @@
+id;frage;beantwortbar;erwartete_quelle;stichwort
+1;Wie lange dauert die Probezeit in der Ausbildung?;ja;3344722;vier Monate|4 Monate
+2;Wie oft kann ich eine nicht bestandene Abschlussprüfung wiederholen?;ja;6421082|3349944|3347758;zweimal|zwei Mal|2 Mal
+3;Was kostet die Ausbildereignungsprüfung?;ja;3284514;170
+4;Wie hoch ist die Gebühr für die Abschlussprüfung in einem kaufmännischen Beruf mit mündlicher Prüfung?;ja;3284514;135
+5;Was kostet die Eintragung eines Ausbildungsvertrags für ein IHK-Unternehmen?;ja;3284514;55
+6;Was passiert, wenn ich am Prüfungstag krank bin?;ja;7254392|6421082|3349944;attest
+7;Ich möchte vor der Prüfung zurücktreten. Welche Gebühr fällt an?;ja;3284514|3310274;50
+8;Bis wann muss der Antrag auf vorzeitige Zulassung zur Winterprüfung gestellt werden?;ja;3346884|6725960;September
+9;Welchen Notendurchschnitt brauche ich für die vorzeitige Zulassung?;ja;3346884|3474866;2,5
+10;Um wie viele Monate kann ich mit Abitur die Ausbildung verkürzen?;ja;3346862;12
+11;Wie viele Jahre Berufserfahrung brauche ich für die Externenprüfung bei einem dreijährigen Beruf?;ja;3353048;4,5
+12;Wie groß darf das Berichtsheft beim Hochladen höchstens sein?;ja;6559446|3344600|6553378|6553370;50 MB
+13;Muss mich der Betrieb am Tag vor der schriftlichen Abschlussprüfung freistellen?;ja;5170544|3349944|3346712|3353556;ja|freizustellen|freigestellt|freistell
+14;Wie viele Urlaubstage hat ein 17-jähriger Azubi mindestens?;ja;3332662;25
+15;Darf mein Betrieb mir Minusstunden anrechnen, wenn nichts zu tun ist?;ja;4914020;nicht|nein
+16;Wie lang muss die Pause für Jugendliche bei mehr als 6 Stunden Arbeit sein?;ja;3346712;60
+17;Was passiert, wenn ich in der Abschlussprüfung täusche?;ja;6421082;0 Punkte|ungenügend
+18;Wie lange werden meine schriftlichen Prüfungsarbeiten aufbewahrt?;ja;6421082|6421086;ein Jahr|1 Jahr
+19;Wann ist Anmeldeschluss für die Abschlussprüfung im Sommer?;ja;6725960;Februar
+20;Wie hoch ist die Mindestausbildungsvergütung im ersten Jahr bei Ausbildungsbeginn 2026?;ja;59ca156c|4671834;724
+21;Was kostet die Abschlussprüfung bei der IHK Bremen?;nein;;
+22;Wie viel verdient ein Bankkaufmann im zweiten Ausbildungsjahr?;nein;;
+23;Wie beantrage ich BAföG für mein Studium?;nein;;
+24;Wann hat die Agentur für Arbeit in Oldenburg geöffnet?;nein;;
+25;Wie wird das Wetter morgen in Oldenburg?;nein;;

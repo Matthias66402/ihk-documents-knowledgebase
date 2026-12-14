@@ -1,0 +1,20 @@
+# Schlüssel
+.env
+
+# Umgebung
+.venv/
+__pycache__/
+.pytest_cache/
+.idea/
+
+# Fremde Inhalte und daraus erzeugte Volltexte: mit `python pipeline.py prepare` neu erzeugen
+data/raw/*
+!data/raw/manifest.jsonl
+data/clean/
+data/chunks*.jsonl
+data/rejected_*.jsonl
+
+# Aus den Texten berechnet
+data/chroma/
+data/embed_cache.jsonl
+data/eval_answers.jsonl

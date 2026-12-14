@@ -1,0 +1,26 @@
+id;frage;beantwortbar;erwartete_quelle;stichwort
+T1;Ich bin schwanger und in der Ausbildung. Kann mir der Betrieb kündigen?;ja;4794512|3346924;unzulässig|nicht kündigen|nicht zulässig|nein|Kündigungsschutz
+T2;Wie viele Wochen vorher muss ich Elternzeit anmelden?;ja;5178322;sieben Wochen|7 Wochen
+T3;Was verdient man während einer Einstiegsqualifizierung im Monat?;ja;3347006;276
+T4;Darf ich ChatGPT für meine Projektarbeit benutzen?;ja;6785896|6949654|6949660;Hilfsmittel|kennzeichn|gekennzeichnet
+T5;Wie lange darf ich während der Ausbildung ins Ausland?;ja;3350712;Viertel
+T6;Wie alt darf die ärztliche Untersuchung sein, wenn ein Minderjähriger die Ausbildung beginnt?;ja;3344714;14 Monate
+T7;Ich habe mein Zeugnis verloren. Was kostet ein neues?;ja;6031766|3284514;10,00|10 Euro|10 €
+T8;Ab wie viel Prozent Fehlzeiten wird es für die Prüfungszulassung kritisch?;ja;3353138;10 %|10 Prozent|10%
+T9;Welche Note sind 85 Punkte?;ja;5024096|6421082|6421086;2,0|gut
+T10;Was muss ein Betrieb mit 5 Azubis für das IHK-Qualitätssiegel zahlen?;ja;4081026;1.350
+T11;Kann ich sofort vor das Arbeitsgericht ziehen, wenn ich Streit mit meinem Ausbilder habe?;ja;3186404|3186440;Schlichtungsausschuss
+T12;Mein Ausbildungsbetrieb ist pleite. Ist mein Vertrag jetzt ungültig?;ja;3346838;bestehen|keine direkten|nicht ungültig
+T13;Wie weit darf die tägliche Ausbildungszeit bei Teilzeit gekürzt werden?;ja;3331912;50
+T14;Was zahlt man in Niedersachsen als Azubi für das D-Ticket ohne Arbeitgeberzuschuss?;ja;6825534;50,40
+T15;Bekomme ich nach einem Aufhebungsvertrag gleich Arbeitslosengeld?;ja;3190784|3346924;12 Wochen|zwölf Wochen
+T16;Wie viele Mitglieder hat ein Prüfungsausschuss?;ja;6421082|6421086|3350292;drei
+T17;Wie lange dauert eine Umschulung in einem dreijährigen Beruf?;ja;4152050|4276706;24 Monate
+T18;Was kostet die Zwischenprüfung in einem gewerblich-technischen Beruf mit praktischer Prüfung?;ja;3284514;150
+T19;Unter welcher Nummer erreiche ich die Telefonseelsorge?;ja;6967630|6824660;0800 111|116 123|0800 1110
+T20;Muss ich mich bei der Prüfung ausweisen?;ja;6421082|6421086;ausweisen|auszuweisen
+T21;Was kostet die Meisterprüfung bei der Handwerkskammer Oldenburg?;nein;;
+T22;Wie viel verdient ein Koch im ersten Ausbildungsjahr?;nein;;
+T23;Wer hat an meiner Berufsschule Vertretungsunterricht?;nein;;
+T24;Wie melde ich ein Gewerbe an?;nein;;
+T25;Welche Ausbildungsbetriebe in Cloppenburg haben noch freie Plätze?;nein;;

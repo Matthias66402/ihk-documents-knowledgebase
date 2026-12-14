@@ -1,0 +1,27 @@
+{
+  "einlesen": {
+    "dokumente": 115,
+    "pdf_seiten": 116,
+    "zeichen": 766448
+  },
+  "bereinigen": {
+    "dokumente_davor": 115,
+    "dokumente_danach": 115,
+    "zeichen_davor": 766448,
+    "zeichen_danach": 529268,
+    "verworfene_teile": 1164
+  },
+  "zuschneiden": {
+    "dokumente": 115,
+    "textabschnitte": 764,
+    "abschnitte": 889
+  },
+  "doppeltes": {
+    "davor": 889,
+    "danach": 875
+  },
+  "einbetten": {
+    "abschnitte": 875,
+    "modell": "text-embedding-3-small"
+  }
+}

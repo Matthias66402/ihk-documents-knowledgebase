@@ -1,0 +1,28 @@
+{
+  "roh": {
+    "fragen_beantwortbar": 20,
+    "fragen_nicht_beantwortbar": 5,
+    "quelle_top5": 20,
+    "quelle_platz1": 16,
+    "stelle_top5": 19,
+    "stelle_platz1": 15,
+    "aehnlichkeit_min_beantwortbar": 0.537,
+    "aehnlichkeit_max_nicht_beantwortbar": 0.734,
+    "antwort_korrekt": 17,
+    "korrekt_abgelehnt": 5,
+    "tokens": 36296
+  },
+  "aufbereitet": {
+    "fragen_beantwortbar": 20,
+    "fragen_nicht_beantwortbar": 5,
+    "quelle_top5": 20,
+    "quelle_platz1": 15,
+    "stelle_top5": 20,
+    "stelle_platz1": 12,
+    "aehnlichkeit_min_beantwortbar": 0.555,
+    "aehnlichkeit_max_nicht_beantwortbar": 0.71,
+    "antwort_korrekt": 17,
+    "korrekt_abgelehnt": 5,
+    "tokens": 27772
+  }
+}
