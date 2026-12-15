@@ -29,6 +29,17 @@ Die Stichwortsuche (`src/keyword.py`) ist standardmäßig aus, weil sie in der M
 
 Die Originale der IHK und alle Volltexte liegen nicht im Repository (fremde Inhalte, teils mit Kontaktdaten). `prepare` lädt und erzeugt sie neu; ändert die IHK ihre Seiten, können die Zahlen abweichen. Herkunft, Abrufzeit und Prüfsumme jeder Datei stehen in `data/raw/manifest.jsonl`.
 
+## Fragen stellen
+
+Nach `prepare` und `embed`:
+
+```powershell
+python ask.py "Wie lange dauert die Probezeit?"   # eine Frage
+python ask.py                                     # Eingabemodus, Ende mit leerer Eingabe
+```
+
+Ausgegeben werden die Antwort und die darin belegten Quellen. Findet der Assistent nichts Passendes, verweist er an die Ausbildungsberatung. Jede Frage steht für sich, es gibt keinen Gesprächsverlauf. Jede Frage geht an OpenAI und verursacht geringe Kosten.
+
 ## Was wo liegt
 
 | Pfad | Inhalt |
