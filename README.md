@@ -40,10 +40,34 @@ python ask.py                                     # Eingabemodus, Ende mit leere
 
 Ausgegeben werden die Antwort und die darin belegten Quellen. Findet der Assistent nichts Passendes, verweist er an die Ausbildungsberatung. Jede Frage steht für sich, es gibt keinen Gesprächsverlauf. Jede Frage geht an OpenAI und verursacht geringe Kosten.
 
+## Einstieg für eine Oberfläche
+
+Eine Oberfläche braucht nur die Funktion `answer(frage)` aus `src/rag.py`; `ask.py` zeigt die Verwendung. Voraussetzung sind ein eigener OpenAI-Schlüssel in `.env` und je ein Lauf von `prepare` und `embed`.
+
+```python
+from src.rag import answer
+
+r = answer("Wie lange dauert die Probezeit?")
+print(r["answer"])
+for i, h in enumerate(r["used"], 1):
+    print(f"[{i}]", h["title"], h["url"])
+```
+
+| Feld | Inhalt |
+|---|---|
+| `answer` | Antworttext mit Belegnummern wie `[3]`, oder der Verweis an die Ausbildungsberatung |
+| `status` | `beantwortet`, `gepasst` (Auszüge gefunden, aber keine Antwort darin) oder `kein_treffer` (nichts ähnlich genug) |
+| `used` | Auszüge, die das Sprachmodell bekam, in der Reihenfolge der Belegnummern, u. a. mit `title`, `heading`, `url`, `text`, `version`, `similarity` |
+| `tokens` | Verbrauch des Sprachmodells, 0 bei `kein_treffer` |
+
+- Quellen nur bei `beantwortet` anzeigen: `used` ist auch bei `gepasst` gefüllt. `cited_sources()` in `ask.py` wählt die im Text belegten aus.
+- Fehler abfangen: `NotFoundError` (chromadb), wenn der Vector Store fehlt, und `OpenAIError` (openai) bei Schlüssel- oder Verbindungsproblemen.
+
 ## Was wo liegt
 
 | Pfad | Inhalt |
 |---|---|
+| `ask.py` | Fragen über die Kommandozeile |
 | `sources.yaml` | Quellenliste mit Begründung, was fehlt |
 | `data/raw/` | Originale und Herkunft (`manifest.jsonl`) |
 | `data/clean/`, `data/chunks.jsonl` | bereinigte Texte, Abschnitte |
